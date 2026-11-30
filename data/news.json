@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "source": "Outlet RSS (CoinDesk, Cointelegraph, Decrypt, The Block, DL News, The Defiant, CryptoSlate, BeInCrypto), last 14 days",
  "tokens": {
   "HBAR": {
@@ -10,7 +10,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "STX": {
@@ -46,7 +46,7 @@
      "FC6",
      "FC3"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "RENDER": {
@@ -57,7 +57,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "AAVE": {
@@ -161,7 +161,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "QNT": {
@@ -172,11 +172,23 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "SOL": {
    "items": [
+    {
+     "title": "World Liberty-Linked Wallets Sell $8.4M in Wrapped Ether and SOL",
+     "source": "The Defiant",
+     "date": "2026-11-30",
+     "url": "https://thedefiant.io/news/defi/world-liberty-linked-wallets-sell-8-4m-in-wrapped-ether-and-sol"
+    },
+    {
+     "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+     "source": "The Block",
+     "date": "2026-11-30",
+     "url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106"
+    },
     {
      "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
      "source": "The Defiant",
@@ -212,18 +224,6 @@
      "source": "The Block",
      "date": "2026-11-25",
      "url": "https://www.theblock.co/news/business/2026-11-25-japans-sbi-smfg-tap-solana-stablecoin-tokenization-joint-venture-446131"
-    },
-    {
-     "title": "SBI, SMFG Launch Solana Venture for Onchain Finance",
-     "source": "The Defiant",
-     "date": "2026-11-25",
-     "url": "https://thedefiant.io/converge/tradfi-and-fintech/sbi-smfg-launch-solana-venture-for-onchain-finance"
-    },
-    {
-     "title": "Solana developers move to stop validators finishing work on blocks that already lost",
-     "source": "CoinDesk",
-     "date": "2026-11-25",
-     "url": "https://www.coindesk.com/tech/2026/11/25/solana-developers-move-to-stop-validators-finishing-work-on-blocks-that-already-lost"
     }
    ],
    "opinion": {
@@ -236,26 +236,26 @@
     ],
     "cited_items": [
      {
-      "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/samsung-wallet-supports-usdc-on-both-solana-and-sui",
+      "title": "World Liberty-Linked Wallets Sell $8.4M in Wrapped Ether and SOL",
+      "url": "https://thedefiant.io/news/defi/world-liberty-linked-wallets-sell-8-4m-in-wrapped-ether-and-sol",
       "source": "The Defiant",
-      "date": "2026-11-29"
+      "date": "2026-11-30"
+     },
+     {
+      "title": "Anza Urges Immediate Agave Upgrade on Solana Mainnet",
+      "url": "https://thedefiant.io/news/blockchains/anza-urges-immediate-agave-upgrade-on-solana-mainnet",
+      "source": "The Defiant",
+      "date": "2026-11-27"
      },
      {
       "title": "VanEck is dropping Gemini from nearly $1 billion in Bitcoin, Ethereum and Solana ETFs",
       "url": "https://cryptoslate.com/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-etfs/",
       "source": "CryptoSlate",
       "date": "2026-11-25"
-     },
-     {
-      "title": "Japan\u2019s SBI, SMFG launch Solana joint venture for stablecoin payments and tokenization",
-      "url": "https://www.theblock.co/news/business/2026-11-25-japans-sbi-smfg-tap-solana-stablecoin-tokenization-joint-venture-446131",
-      "source": "The Block",
-      "date": "2026-11-25"
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "TAO": {
@@ -282,11 +282,41 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "ETH": {
    "items": [
+    {
+     "title": "Tom Lee\u2019s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+     "source": "Decrypt",
+     "date": "2026-11-30",
+     "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked"
+    },
+    {
+     "title": "World Liberty-Linked Wallets Sell $8.4M in Wrapped Ether and SOL",
+     "source": "The Defiant",
+     "date": "2026-11-30",
+     "url": "https://thedefiant.io/news/defi/world-liberty-linked-wallets-sell-8-4m-in-wrapped-ether-and-sol"
+    },
+    {
+     "title": "Claude's New Breakthrough Could Cost Ethereum Years of Development",
+     "source": "BeInCrypto",
+     "date": "2026-11-30",
+     "url": "https://beincrypto.com/ethereum-claude-ai-cryptography-threat-development-delays/"
+    },
+    {
+     "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+     "source": "The Block",
+     "date": "2026-11-30",
+     "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079"
+    },
+    {
+     "title": "Kobeissi Doubts Unpublished Finding Affects Bitcoin or Ethereum Today",
+     "source": "The Defiant",
+     "date": "2026-11-30",
+     "url": "https://thedefiant.io/news/security/kobeissi-doubts-unpublished-finding-affects-bitcoin-or-ethereum-today"
+    },
     {
      "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
      "source": "CryptoSlate",
@@ -304,36 +334,6 @@
      "source": "BeInCrypto",
      "date": "2026-11-28",
      "url": "https://beincrypto.com/wlfi-crashes-world-liberty-sells-ethereum/"
-    },
-    {
-     "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegot\u00e1 and Beyond",
-     "source": "Decrypt",
-     "date": "2026-11-27",
-     "url": "https://decrypt.co/resources/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond"
-    },
-    {
-     "title": "Atoshi Bridge Drained of 201 Million ATOS on Ethereum",
-     "source": "The Defiant",
-     "date": "2026-11-27",
-     "url": "https://thedefiant.io/news/hacks/atoshi-bridge-drained-of-201-million-atos-on-ethereum"
-    },
-    {
-     "title": "Bit Digital borrowed against Ethereum to fund AI, and now its crypto treasury is paying the price",
-     "source": "CryptoSlate",
-     "date": "2026-11-27",
-     "url": "https://cryptoslate.com/bit-digital-borrowed-against-ethereum-to-fund-ai-and-now-its-crypto-treasury-is-paying-the-price/"
-    },
-    {
-     "title": "$100 in Ethereum's ICO Is Now $555,000, but Wall Street Keeps Selling ETH",
-     "source": "BeInCrypto",
-     "date": "2026-11-27",
-     "url": "https://beincrypto.com/ethereum-ico-555000-wall-street-selling/"
-    },
-    {
-     "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-     "source": "Decrypt",
-     "date": "2026-11-27",
-     "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade"
     }
    ],
    "opinion": {
@@ -344,16 +344,16 @@
     ],
     "cited_items": [
      {
-      "title": "Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts",
-      "url": "https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/",
-      "source": "CryptoSlate",
-      "date": "2026-11-28"
+      "title": "World Liberty-Linked Wallets Sell $8.4M in Wrapped Ether and SOL",
+      "url": "https://thedefiant.io/news/defi/world-liberty-linked-wallets-sell-8-4m-in-wrapped-ether-and-sol",
+      "source": "The Defiant",
+      "date": "2026-11-30"
      }
     ],
     "filters": [
      "FB1"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "SKY": {
@@ -380,7 +380,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "XMR": {
@@ -484,7 +484,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "INJ": {
@@ -551,7 +551,7 @@
     "filters": [
      "FC4"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "NEAR": {
@@ -562,7 +562,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "UNI": {
@@ -615,7 +615,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "HYPE": {
@@ -693,11 +693,17 @@
     "filters": [
      "FA1"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "LINK": {
    "items": [
+    {
+     "title": "Chainlink Set to End CCIP Support for 11 Blockchains",
+     "source": "The Defiant",
+     "date": "2026-11-30",
+     "url": "https://thedefiant.io/news/infrastructure/chainlink-set-to-end-ccip-support-for-11-blockchains"
+    },
     {
      "title": "Fidelity files for Chainlink ETF, Musk\u2019s X wins ruling in alleged bitcoin content-farm case, and more",
      "source": "The Block",
@@ -738,20 +744,20 @@
     ],
     "cited_items": [
      {
+      "title": "Fidelity files for spot Chainlink ETF with planned Nasdaq listing",
+      "url": "https://www.theblock.co/news/business/2026-11-25-fidelity-chainlink-etf-nasdaq-listing-446735",
+      "source": "The Block",
+      "date": "2026-11-25"
+     },
+     {
       "title": "Fidelity Files for Spot Chainlink Fund on Nasdaq",
       "url": "https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-spot-chainlink-fund-on-nasdaq",
       "source": "The Defiant",
       "date": "2026-11-25"
-     },
-     {
-      "title": "Chainlink, UBS Pilot Onchain Structured Note Servicing",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/chainlink-ubs-pilot-onchain-structured-note-servicing",
-      "source": "The Defiant",
-      "date": "2026-11-19"
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "FET": {
@@ -762,7 +768,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "BNB": {
@@ -852,7 +858,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "Canton": {
@@ -879,7 +885,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "AVAX": {
@@ -906,7 +912,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "KAS": {
@@ -917,7 +923,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "VET": {
@@ -928,7 +934,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "TRX": {
@@ -981,7 +987,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "CVX": {
@@ -1008,7 +1014,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "LTC": {
@@ -1019,7 +1025,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "SUI": {
@@ -1098,7 +1104,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "SNX": {
@@ -1111,7 +1117,7 @@
     "filters": [
      "FC4"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "ADA": {
@@ -1177,7 +1183,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "DOT": {
@@ -1188,7 +1194,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "POL": {
@@ -1224,7 +1230,7 @@
      "FC1",
      "FC4"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "CRV": {
@@ -1260,7 +1266,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "Sonic": {
@@ -1271,7 +1277,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "ICP": {
@@ -1282,7 +1288,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "YFI": {
@@ -1293,7 +1299,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "COMP": {
@@ -1304,7 +1310,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "DASH": {
@@ -1315,7 +1321,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "JUP": {
@@ -1348,11 +1354,23 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "XRP": {
    "items": [
+    {
+     "title": "Will Flare\u2019s FXRP update change how holders get their XRP back?",
+     "source": "CryptoSlate",
+     "date": "2026-11-30",
+     "url": "https://cryptoslate.com/will-flares-fxrp-update-change-how-holders-get-their-xrp-back/"
+    },
+    {
+     "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+     "source": "CoinDesk",
+     "date": "2026-11-30",
+     "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
+    },
     {
      "title": "XRP Holders Want to Burn 31 Billion Tokens, But Ripple CTO Pushes Back",
      "source": "BeInCrypto",
@@ -1388,18 +1406,6 @@
      "source": "The Block",
      "date": "2026-11-24",
      "url": "https://www.theblock.co/news/markets/2026-11-24-xrpl-dex-volume-q3-2026-evernorth-report-445395"
-    },
-    {
-     "title": "XRP Price is Showing a Historical Pattern That Led to a 200% Rally",
-     "source": "BeInCrypto",
-     "date": "2026-11-24",
-     "url": "https://beincrypto.com/xrp-price-historical-pattern-200-percent-rally-2027/"
-    },
-    {
-     "title": "Bitrue AI Finds XRP Echoes November 2022, Before Its Rally the Next Year",
-     "source": "BeInCrypto",
-     "date": "2026-11-23",
-     "url": "https://beincrypto.com/bitrue-ai-finds-xrp-echoes-november-2022/"
     }
    ],
    "opinion": {
@@ -1414,6 +1420,18 @@
     ],
     "cited_items": [
      {
+      "title": "Will Flare\u2019s FXRP update change how holders get their XRP back?",
+      "url": "https://cryptoslate.com/will-flares-fxrp-update-change-how-holders-get-their-xrp-back/",
+      "source": "CryptoSlate",
+      "date": "2026-11-30"
+     },
+     {
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "source": "CoinDesk",
+      "date": "2026-11-30"
+     },
+     {
       "title": "XRP Holders Want to Burn 31 Billion Tokens, But Ripple CTO Pushes Back",
       "url": "https://beincrypto.com/xrp-ripple-escrow-burn-campaign/",
       "source": "BeInCrypto",
@@ -1426,26 +1444,14 @@
       "date": "2026-11-27"
      },
      {
-      "title": "XRP Ledger Lending Clears Vote Threshold, Eyes Dec. 11",
-      "url": "https://thedefiant.io/news/defi/xrp-ledger-lending-clears-vote-threshold-eyes-dec-11",
-      "source": "The Defiant",
-      "date": "2026-11-27"
-     },
-     {
       "title": "Ripple is worth $90 a share to one fund and $300 to another, SEC filings show",
       "url": "https://www.coindesk.com/markets/2026/11/26/ripple-is-worth-usd90-a-share-to-one-fund-and-usd300-to-another-sec-filings-show",
       "source": "CoinDesk",
       "date": "2026-11-26"
-     },
-     {
-      "title": "XRP Ledger DEX volume hits 4.51 million XRP a day in Q3 as big traders take over: Evernorth",
-      "url": "https://www.theblock.co/news/markets/2026-11-24-xrpl-dex-volume-q3-2026-evernorth-report-445395",
-      "source": "The Block",
-      "date": "2026-11-24"
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "MORPHO": {
@@ -1526,7 +1532,7 @@
      "FA3",
      "FC3"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "SEI": {
@@ -1544,7 +1550,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "ZEC": {
@@ -1648,7 +1654,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "TON": {
@@ -1661,7 +1667,7 @@
     "filters": [
      "FC3"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "EGLD": {
@@ -1672,7 +1678,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "WLD": {
@@ -1683,7 +1689,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "PLUME": {
@@ -1694,7 +1700,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "KAITO": {
@@ -1705,7 +1711,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "VIRTUAL": {
@@ -1716,11 +1722,47 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "BTC": {
    "items": [
+    {
+     "title": "SpaceX-Tesla Merger Is Getting Closer\u2014And With It, a $1.8 Billion Bitcoin Pile",
+     "source": "Decrypt",
+     "date": "2026-11-30",
+     "url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile"
+    },
+    {
+     "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
+     "source": "CryptoSlate",
+     "date": "2026-11-30",
+     "url": "https://cryptoslate.com/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc/"
+    },
+    {
+     "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+     "source": "Cointelegraph",
+     "date": "2026-11-30",
+     "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+     "source": "CoinDesk",
+     "date": "2026-11-30",
+     "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost"
+    },
+    {
+     "title": "Kobeissi Says Reported Anthropic Finding Unlikely to Affect Bitcoin Today",
+     "source": "The Defiant",
+     "date": "2026-11-30",
+     "url": "https://thedefiant.io/news/security/kobeissi-says-reported-anthropic-finding-unlikely-to-affect-bitcoin-today"
+    },
+    {
+     "title": "Anthropic\u2019s impending cryptanalysis discovery threatens Bitcoin\u2019s quantum-proof future \u2013 reports",
+     "source": "CryptoSlate",
+     "date": "2026-11-30",
+     "url": "https://cryptoslate.com/bitcoins-quantum-proof-future-could-be-challenged-within-hours-by-a-new-anthropic-discovery/"
+    },
     {
      "title": "Riot\u2019s Bitcoin mine could lose access to power even when Texas has electricity to spare",
      "source": "CryptoSlate",
@@ -1732,42 +1774,6 @@
      "source": "CryptoSlate",
      "date": "2026-11-29",
      "url": "https://cryptoslate.com/bitcoin-lightning-fix-targets-funds-routing-nodes-could-lose-after-a-crash/"
-    },
-    {
-     "title": "Bitcoin Wallet Wakes Up After 16 Years, Fueling Quantum Attack Fears",
-     "source": "BeInCrypto",
-     "date": "2026-11-29",
-     "url": "https://beincrypto.com/dormant-2010-bitcoin-wallet-quantum-speculation/"
-    },
-    {
-     "title": "Why Bitcoin Core users need a fresh backup after first-time wallet encryption",
-     "source": "CryptoSlate",
-     "date": "2026-11-29",
-     "url": "https://cryptoslate.com/why-bitcoin-core-users-need-a-fresh-backup-after-first-time-wallet-encryption/"
-    },
-    {
-     "title": "What a 12-cent Bitcoin ETF option reveals about crash protection",
-     "source": "CryptoSlate",
-     "date": "2026-11-28",
-     "url": "https://cryptoslate.com/what-a-12-cent-bitcoin-etf-option-reveals-about-crash-protection/"
-    },
-    {
-     "title": "Bitcoin futures were just $38 above spot before Monday\u2019s funding test",
-     "source": "CryptoSlate",
-     "date": "2026-11-28",
-     "url": "https://cryptoslate.com/bitcoin-futures-were-just-38-above-spot-before-mondays-funding-test/"
-    },
-    {
-     "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-     "source": "CoinDesk",
-     "date": "2026-11-28",
-     "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
-    },
-    {
-     "title": "Bitcoin\u2019s $1 Million Bull Now Says AI Could Send It to Zero",
-     "source": "BeInCrypto",
-     "date": "2026-11-28",
-     "url": "https://beincrypto.com/chamath-bitcoin-million-to-zero-ai-warning/"
     }
    ],
    "opinion": {
@@ -1779,20 +1785,20 @@
     ],
     "cited_items": [
      {
-      "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
-      "url": "https://cryptoslate.com/bitcoin-lightning-fix-targets-funds-routing-nodes-could-lose-after-a-crash/",
+      "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
+      "url": "https://cryptoslate.com/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc/",
       "source": "CryptoSlate",
-      "date": "2026-11-29"
+      "date": "2026-11-30"
      },
      {
-      "title": "Bitcoin Wallet Wakes Up After 16 Years, Fueling Quantum Attack Fears",
-      "url": "https://beincrypto.com/dormant-2010-bitcoin-wallet-quantum-speculation/",
-      "source": "BeInCrypto",
-      "date": "2026-11-29"
+      "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+      "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "2026-11-30"
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "VVV": {
@@ -1832,7 +1838,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "PENDLE": {
@@ -1843,7 +1849,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "AERO": {
@@ -1857,7 +1863,7 @@
      "FC3",
      "FB2"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "RAY": {
@@ -1868,7 +1874,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "PUMP": {
@@ -1934,11 +1940,17 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "LDO": {
    "items": [
+    {
+     "title": "Lido Foundations Seek $35M in Shift Beyond Staking",
+     "source": "The Defiant",
+     "date": "2026-11-30",
+     "url": "https://thedefiant.io/news/defi/lido-foundations-seek-35m-in-shift-beyond-staking"
+    },
     {
      "title": "Lido Widens Operator Penalties After Slashing Exposed Gap",
      "source": "The Defiant",
@@ -1950,46 +1962,27 @@
      "source": "The Defiant",
      "date": "2026-11-19",
      "url": "https://thedefiant.io/news/defi/lido-dao-votes-on-framework-for-its-lending-protocol"
-    },
-    {
-     "title": "Lido Lend Plan Would Block Repayments, Not Interest",
-     "source": "The Defiant",
-     "date": "2026-11-15",
-     "url": "https://thedefiant.io/news/defi/lido-lend-plan-would-block-repayments-not-interest"
-    },
-    {
-     "title": "Lido\u2019s lending plan could block loan repayments without stopping interest",
-     "source": "CryptoSlate",
-     "date": "2026-11-15",
-     "url": "https://cryptoslate.com/lidos-lending-plan-could-block-loan-repayments-without-stopping-interest/"
     }
    ],
    "opinion": {
     "stance": "bearish",
     "text": "Two independent pieces confirm Lido's staking share is shrinking even as institutional ETH staking overall booms [3][4], sharpening the core moat-erosion risk. An Oct 2026 CSM mainnet date [6] and a Sept 17 institutional discussion [1] are minor counterweights. [2][5] are filler.",
     "cited": [
-     3,
-     4
+     3
     ],
     "cited_items": [
      {
-      "title": "Lido Lend Plan Would Block Repayments, Not Interest",
-      "url": "https://thedefiant.io/news/defi/lido-lend-plan-would-block-repayments-not-interest",
+      "title": "Lido DAO Votes on Framework for Its Lending Protocol",
+      "url": "https://thedefiant.io/news/defi/lido-dao-votes-on-framework-for-its-lending-protocol",
       "source": "The Defiant",
-      "date": "2026-11-15"
-     },
-     {
-      "title": "Lido\u2019s lending plan could block loan repayments without stopping interest",
-      "url": "https://cryptoslate.com/lidos-lending-plan-could-block-loan-repayments-without-stopping-interest/",
-      "source": "CryptoSlate",
-      "date": "2026-11-15"
+      "date": "2026-11-19"
      }
     ],
     "filters": [
      "FA3",
      "FC6"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "ENA": {
@@ -2029,7 +2022,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "ONDO": {
@@ -2095,7 +2088,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "LEO": {
@@ -2106,7 +2099,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "OKB": {
@@ -2182,7 +2175,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "ARB": {
@@ -2209,7 +2202,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "XLM": {
@@ -2239,7 +2232,7 @@
      "FA3",
      "FC3"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "BCH": {
@@ -2250,7 +2243,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "ETC": {
@@ -2261,7 +2254,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   },
   "XTZ": {
@@ -2274,7 +2267,7 @@
     "filters": [
      "FC6"
     ],
-    "as_of": "2026-11-29"
+    "as_of": "2026-11-30"
    }
   }
  }
