@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-01",
+ "as_of": "2026-12-01",
  "rater": "Claude Fable 5.1 with web search",
  "rubric": "research/RUBRIC.md",
  "tokens": {
@@ -228,7 +228,7 @@
     1,
     0,
     1,
-    0,
+    1,
     0,
     1,
     1,
@@ -705,7 +705,7 @@
     0,
     0,
     0,
-    0,
+    1,
     1,
     1,
     0,
@@ -2278,7 +2278,7 @@
   "PLUME": {
    "bits": [
     0,
-    0,
+    1,
     0,
     1,
     1,
@@ -2293,7 +2293,7 @@
    ],
    "evidence": {
     "FA1": "No disclosure or on-chain data verifying team/foundation non-selling post Jan-2026 cliff; unverifiable = 0",
-    "FA2": "Circulating 63.9% of 10B capped supply, below 70%",
+    "FA2": "Corrected: 70.3% of existing supply circulating (stale max-supply cap ignored); future emission is judged under FB3. Was: Circulating 63.9% of 10B capped supply, below 70%",
     "FA3": "DeFi TVL $6.5M (Aug-2026) vs $237M (Nov-2025); RWA value ~$177M, far behind Ethereum/Canton/Ondo in RWA",
     "FA4": "CEO Chris Yin + Teddy Pornprinya still shipping (ArbOS 51 Feb-2026, ADGM license, Nest on Solana); CTO Shen died May-2025",
     "FB1": "PLUME is the native gas token of Plume mainnet (Arbitrum Orbit L2)",
