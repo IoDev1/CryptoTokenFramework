@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-02 02:08 UTC",
+ "as_of": "2026-12-03 07:02 UTC",
  "rubric": "research/RUBRIC_v2.md",
  "available_weight": 6.0,
  "total_weight": 10.0,
- "inflation_window_days": 83,
- "drawdown_median": -89.5,
+ "inflation_window_days": 84,
+ "drawdown_median": -90.05000000000001,
  "tokens": {
   "HBAR": {
    "cells": {
@@ -18,8 +18,8 @@
     "S1": "Listed 2019; Jan-2025 price $0.278 was 49% of the pre-2022 ATH $0.5692",
     "S3": "Revenue $0 (source Hedera)",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (88.7% of existing supply circulating); fail inflation < 3%/yr (measured +5.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $20M vs $73M a year ago (-73%), DeFiLlama Hedera"
+    "S5": "ok circ >= 70% (88.7% of existing supply circulating); fail inflation < 3%/yr (measured +4.9%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $19M vs $79M a year ago (-76%), DeFiLlama Hedera"
    },
    "q_mech": 1.7,
    "entry": {
@@ -27,8 +27,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-91.0% from ATH (>= 75% down)",
-    "E2": "drawdown -91.0% vs universe median -89.5% (worse)"
+    "E1": "-91.4% from ATH (>= 75% down)",
+    "E2": "drawdown -91.4% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -37,7 +37,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 39
+   "rank": 40
   },
   "STX": {
    "cells": {
@@ -51,8 +51,8 @@
     "S1": "Listed 2019; new all-time high 2024-04-01 after the 2022 bear",
     "S3": "Revenue $0 (source Stacks)",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +5.1%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $48M vs $113M a year ago (-58%), DeFiLlama Stacks"
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +5.1%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $47M vs $120M a year ago (-61%), DeFiLlama Stacks"
    },
    "q_mech": 4.6,
    "entry": {
@@ -60,8 +60,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-93.1% from ATH (>= 75% down)",
-    "E2": "drawdown -93.1% vs universe median -89.5% (worse)"
+    "E1": "-93.5% from ATH (>= 75% down)",
+    "E2": "drawdown -93.5% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -82,9 +82,9 @@
    },
    "evidence": {
     "S1": "Listed 2020 as RNDR; new all-time high 2024-03-17 after the 2022 bear",
-    "S3": "FDV / annualised revenue = 271x (rev30d $220,841)",
-    "S4": "Revenue $220,841/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (99.0% of existing supply circulating); fail inflation < 3%/yr (measured +32.3%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S3": "FDV / annualised revenue = 235x (rev30d $248,898)",
+    "S4": "Revenue $248,898/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (99.0% of existing supply circulating); fail inflation < 3%/yr (measured +31.9%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 4.6,
@@ -93,8 +93,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-90.6% from ATH (>= 75% down)",
-    "E2": "drawdown -90.6% vs universe median -89.5% (worse)"
+    "E1": "-90.8% from ATH (>= 75% down)",
+    "E2": "drawdown -90.8% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -115,10 +115,10 @@
    },
    "evidence": {
     "S1": "Listed 2020; Jan-2025 price $288.2 was 44% of the pre-2022 ATH $661.7",
-    "S3": "FDV / annualised revenue = 18x (rev30d $7,149,939)",
-    "S4": "rev30d $7,149,939 vs prior $5,954,643 (+20%); annualised >= 70% of 1y $85,641,499",
-    "S5": "ok circ >= 70% (96.5% of existing supply circulating); ok inflation < 3%/yr (measured +0.5%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $15,867M vs $29,672M a year ago (-47%), DeFiLlama aave"
+    "S3": "FDV / annualised revenue = 13x (rev30d $9,194,763)",
+    "S4": "rev30d $9,194,763 vs prior $5,963,329 (+54%); annualised >= 70% of 1y $87,529,828",
+    "S5": "ok circ >= 70% (96.5% of existing supply circulating); ok inflation < 3%/yr (measured +0.5%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $15,716M vs $30,366M a year ago (-48%), DeFiLlama aave"
    },
    "q_mech": 7.5,
    "entry": {
@@ -126,8 +126,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-85.4% from ATH (>= 75% down)",
-    "E2": "drawdown -85.4% vs universe median -89.5% (better)"
+    "E1": "-86.1% from ATH (>= 75% down)",
+    "E2": "drawdown -86.1% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -150,7 +150,7 @@
     "S1": "Listed 2018; Jan-2025 price $104.5 was 24% of the pre-2022 ATH $427.4",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (99.6% of existing supply circulating); ok inflation < 3%/yr (measured +0.4%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S5": "ok circ >= 70% (99.6% of existing supply circulating); ok inflation < 3%/yr (measured +0.4%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 2.5,
@@ -159,8 +159,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-66.8% from ATH (< 75% down)",
-    "E2": "drawdown -66.8% vs universe median -89.5% (better)"
+    "E1": "-67.6% from ATH (< 75% down)",
+    "E2": "drawdown -67.6% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -181,10 +181,10 @@
    },
    "evidence": {
     "S1": "Listed 2020; new all-time high 2025-01-19 after the 2022 bear",
-    "S3": "FDV / annualised revenue = 4208x (rev30d $912,320)",
-    "S4": "Revenue $912,320/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (92.8% of existing supply circulating); fail inflation < 3%/yr (measured +4.7%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $4,662M vs $8,182M a year ago (-43%), DeFiLlama Solana"
+    "S3": "FDV / annualised revenue = 3866x (rev30d $931,328)",
+    "S4": "Revenue $931,328/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (92.8% of existing supply circulating); fail inflation < 3%/yr (measured +4.9%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $4,610M vs $8,972M a year ago (-49%), DeFiLlama Solana"
    },
    "q_mech": 4.6,
    "entry": {
@@ -192,8 +192,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-75.4% from ATH (>= 75% down)",
-    "E2": "drawdown -75.4% vs universe median -89.5% (better)"
+    "E1": "-76.9% from ATH (>= 75% down)",
+    "E2": "drawdown -76.9% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -216,7 +216,7 @@
     "S1": "Listed 2023: has not been through a full bear market yet",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +97.9%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +96.7%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 1.2,
@@ -225,8 +225,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-76.1% from ATH (>= 75% down)",
-    "E2": "drawdown -76.1% vs universe median -89.5% (better)"
+    "E1": "-76.9% from ATH (>= 75% down)",
+    "E2": "drawdown -76.9% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -247,10 +247,10 @@
    },
    "evidence": {
     "S1": "Listed 2015; new all-time high 2025-08-24 after the 2022 bear",
-    "S3": "FDV / annualised revenue = 5716x (rev30d $2,958,043)",
-    "S4": "rev30d $2,958,043 vs prior $7,176,184 (-59%); annualised >= 70% of 1y $46,883,578",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.8%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $36,249M vs $62,429M a year ago (-42%), DeFiLlama Ethereum"
+    "S3": "FDV / annualised revenue = 5505x (rev30d $2,953,496)",
+    "S4": "rev30d $2,953,496 vs prior $7,176,145 (-59%); annualised >= 70% of 1y $46,863,699",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.9%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $36,007M vs $64,739M a year ago (-44%), DeFiLlama Ethereum"
    },
    "q_mech": 5.8,
    "entry": {
@@ -258,8 +258,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-66.5% from ATH (< 75% down)",
-    "E2": "drawdown -66.5% vs universe median -89.5% (better)"
+    "E1": "-67.7% from ATH (< 75% down)",
+    "E2": "drawdown -67.7% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -280,10 +280,10 @@
    },
    "evidence": {
     "S1": "Listed 2017 as MKR; Jan-2025 price was 23% of the pre-2022 MKR ATH $6292",
-    "S3": "FDV / annualised revenue = 7x (rev30d $14,117,681)",
-    "S4": "rev30d $14,117,681 vs prior $13,371,544 (+6%); annualised >= 70% of 1y $184,884,999",
-    "S5": "ok circ >= 70% (99.3% of existing supply circulating); ok inflation < 3%/yr (measured -2.9%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $3,897M vs $6,140M a year ago (-37%), DeFiLlama sky-lending"
+    "S3": "FDV / annualised revenue = 7x (rev30d $14,115,506)",
+    "S4": "rev30d $14,115,506 vs prior $13,373,912 (+6%); annualised >= 70% of 1y $184,550,311",
+    "S5": "ok circ >= 70% (99.3% of existing supply circulating); ok inflation < 3%/yr (measured -2.9%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $3,833M vs $6,411M a year ago (-40%), DeFiLlama sky-lending"
    },
    "q_mech": 5.0,
    "entry": {
@@ -291,8 +291,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-49.1% from ATH (< 75% down)",
-    "E2": "drawdown -49.1% vs universe median -89.5% (better)"
+    "E1": "-51.6% from ATH (< 75% down)",
+    "E2": "drawdown -51.6% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -315,7 +315,7 @@
     "S1": "Listed 2014; new all-time high 2026-01-14 after the 2022 bear",
     "S3": "Revenue $0 (source Monero)",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.8%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.8%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 5.8,
@@ -324,8 +324,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-51.0% from ATH (< 75% down)",
-    "E2": "drawdown -51.0% vs universe median -89.5% (better)"
+    "E1": "-53.0% from ATH (< 75% down)",
+    "E2": "drawdown -53.0% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -346,10 +346,10 @@
    },
    "evidence": {
     "S1": "Listed 2020; new all-time high 2024-03-14 after the 2022 bear",
-    "S3": "FDV / annualised revenue = 193x (rev30d $257,603)",
-    "S4": "Revenue $257,603/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $14M vs $16M a year ago (-13%), DeFiLlama Injective"
+    "S3": "FDV / annualised revenue = 188x (rev30d $261,927)",
+    "S4": "Revenue $261,927/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $14M vs $16M a year ago (-14%), DeFiLlama Injective"
    },
    "q_mech": 6.7,
    "entry": {
@@ -358,7 +358,7 @@
    },
    "entry_evidence": {
     "E1": "-88.7% from ATH (>= 75% down)",
-    "E2": "drawdown -88.7% vs universe median -89.5% (better)"
+    "E2": "drawdown -88.7% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -375,23 +375,23 @@
     "S3": 0.0,
     "S4": 0.0,
     "S5": 1.0,
-    "S8": 1.0
+    "S8": 0.5
    },
    "evidence": {
     "S1": "Listed 2020; Jan-2025 price $4.97 was 24% of the pre-2022 ATH $20.44",
-    "S3": "FDV / annualised revenue = 4701x (rev30d $72,171)",
-    "S4": "Revenue $72,171/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +2.4%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $142M vs $127M a year ago (+12%), DeFiLlama Near"
+    "S3": "FDV / annualised revenue = 4530x (rev30d $75,319)",
+    "S4": "Revenue $75,319/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +2.5%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $146M vs $136M a year ago (+8%), DeFiLlama Near"
    },
-   "q_mech": 3.3,
+   "q_mech": 2.9,
    "entry": {
     "E1": 1,
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-84.8% from ATH (>= 75% down)",
-    "E2": "drawdown -84.8% vs universe median -89.5% (better)"
+    "E1": "-84.7% from ATH (>= 75% down)",
+    "E2": "drawdown -84.7% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -400,7 +400,7 @@
     "G1-G5 gates"
    ],
    "tier": "watch",
-   "rank": 18
+   "rank": 23
   },
   "UNI": {
    "cells": {
@@ -412,10 +412,10 @@
    },
    "evidence": {
     "S1": "Listed 2020; Jan-2025 price $13.64 was 30% of the pre-2022 ATH $44.92",
-    "S3": "FDV / annualised revenue = 54x (rev30d $6,496,114)",
-    "S4": "rev30d $6,496,114 vs prior $7,988,237 (-19%); annualised >= 70% of 1y $67,773,741",
-    "S5": "fail circ >= 70% (68.6% of existing supply circulating); ok inflation < 3%/yr (measured -11.5%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $2,923M vs $3,889M a year ago (-25%), DeFiLlama uniswap"
+    "S3": "FDV / annualised revenue = 52x (rev30d $6,480,872)",
+    "S4": "rev30d $6,480,872 vs prior $8,065,415 (-20%); annualised >= 70% of 1y $67,945,855",
+    "S5": "fail circ >= 70% (68.6% of existing supply circulating); ok inflation < 3%/yr (measured -11.4%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $2,880M vs $4,111M a year ago (-30%), DeFiLlama uniswap"
    },
    "q_mech": 0.8,
    "entry": {
@@ -423,8 +423,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-89.4% from ATH (>= 75% down)",
-    "E2": "drawdown -89.4% vs universe median -89.5% (better)"
+    "E1": "-89.9% from ATH (>= 75% down)",
+    "E2": "drawdown -89.9% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -433,7 +433,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 52
+   "rank": 53
   },
   "HYPE": {
    "cells": {
@@ -445,10 +445,10 @@
    },
    "evidence": {
     "S1": "Listed 2024: has not been through a full bear market yet",
-    "S3": "FDV / annualised revenue = 67x (rev30d $79,373,655)",
-    "S4": "rev30d $79,373,655 vs prior $65,108,678 (+22%); annualised >= 70% of 1y $685,795,577",
-    "S5": "fail circ >= 70% (25.0% of existing supply circulating); fail inflation < 3%/yr (measured +30.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $2,383M vs $1,659M a year ago (+44%), DeFiLlama Hyperliquid L1"
+    "S3": "FDV / annualised revenue = 62x (rev30d $79,118,181)",
+    "S4": "rev30d $79,118,181 vs prior $66,292,552 (+19%); annualised >= 70% of 1y $685,546,779",
+    "S5": "fail circ >= 70% (25.0% of existing supply circulating); fail inflation < 3%/yr (measured +29.7%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $2,297M vs $1,755M a year ago (+31%), DeFiLlama Hyperliquid L1"
    },
    "q_mech": 3.3,
    "entry": {
@@ -456,8 +456,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-31.6% from ATH (< 75% down)",
-    "E2": "drawdown -31.6% vs universe median -89.5% (better)"
+    "E1": "-36.5% from ATH (< 75% down)",
+    "E2": "drawdown -36.5% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -466,7 +466,7 @@
     "G1-G5 gates"
    ],
    "tier": "watch",
-   "rank": 19
+   "rank": 18
   },
   "LINK": {
    "cells": {
@@ -478,10 +478,10 @@
    },
    "evidence": {
     "S1": "Listed 2017; Jan-2025 price $19.84 was 38% of the pre-2022 ATH $52.7",
-    "S3": "FDV / annualised revenue = 170x (rev30d $4,369,026)",
+    "S3": "FDV / annualised revenue = 165x (rev30d $4,369,026)",
     "S4": "rev30d $4,369,026 vs prior $4,279,831 (+2%); annualised >= 70% of 1y $58,658,693",
-    "S5": "ok circ >= 70% (76.7% of existing supply circulating); fail inflation < 3%/yr (measured +11.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $1,674M vs $1,542M a year ago (+9%), DeFiLlama chainlink"
+    "S5": "ok circ >= 70% (76.7% of existing supply circulating); fail inflation < 3%/yr (measured +10.9%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $1,667M vs $1,593M a year ago (+5%), DeFiLlama chainlink"
    },
    "q_mech": 2.1,
    "entry": {
@@ -489,8 +489,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-83.1% from ATH (>= 75% down)",
-    "E2": "drawdown -83.1% vs universe median -89.5% (better)"
+    "E1": "-83.6% from ATH (>= 75% down)",
+    "E2": "drawdown -83.6% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -499,7 +499,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 38
+   "rank": 37
   },
   "FET": {
    "cells": {
@@ -513,7 +513,7 @@
     "S1": "Listed 2019; new all-time high 2024-03-28 after the 2022 bear",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (85.2% of existing supply circulating); ok inflation < 3%/yr (measured -0.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S5": "ok circ >= 70% (85.2% of existing supply circulating); ok inflation < 3%/yr (measured -0.0%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 4.6,
@@ -522,8 +522,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-96.5% from ATH (>= 75% down)",
-    "E2": "drawdown -96.5% vs universe median -89.5% (worse)"
+    "E1": "-96.6% from ATH (>= 75% down)",
+    "E2": "drawdown -96.6% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -544,10 +544,10 @@
    },
    "evidence": {
     "S1": "Listed 2017; new all-time high 2025-10-13 after the 2022 bear",
-    "S3": "FDV / annualised revenue = 6121x (rev30d $1,010,713)",
-    "S4": "rev30d $1,010,713 vs prior $1,270,020 (-20%); annualised >= 70% of 1y $15,882,651",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured -5.5%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $4,227M vs $6,525M a year ago (-35%), DeFiLlama BSC"
+    "S3": "FDV / annualised revenue = 5651x (rev30d $1,053,550)",
+    "S4": "rev30d $1,053,550 vs prior $1,240,566 (-15%); annualised >= 70% of 1y $15,918,647",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured -5.4%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $4,160M vs $6,894M a year ago (-40%), DeFiLlama BSC"
    },
    "q_mech": 5.8,
    "entry": {
@@ -555,8 +555,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-58.8% from ATH (< 75% down)",
-    "E2": "drawdown -58.8% vs universe median -89.5% (better)"
+    "E1": "-60.3% from ATH (< 75% down)",
+    "E2": "drawdown -60.3% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -579,7 +579,7 @@
     "S1": "Listed 2025: has not been through a full bear market yet",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +6.5%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +6.5%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "TVL series shorter than a year (Canton)"
    },
    "q_mech": 1.2,
@@ -588,8 +588,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-62.0% from ATH (< 75% down)",
-    "E2": "drawdown -62.0% vs universe median -89.5% (better)"
+    "E1": "-62.1% from ATH (< 75% down)",
+    "E2": "drawdown -62.1% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -610,10 +610,10 @@
    },
    "evidence": {
     "S1": "Listed 2020; Jan-2025 price $36.56 was 25% of the pre-2022 ATH $145",
-    "S3": "FDV / annualised revenue = 770x (rev30d $329,263)",
-    "S4": "Revenue $329,263/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (94.7% of existing supply circulating); fail inflation < 3%/yr (measured +15.3%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $430M vs $1,190M a year ago (-64%), DeFiLlama Avalanche"
+    "S3": "FDV / annualised revenue = 741x (rev30d $327,618)",
+    "S4": "Revenue $327,618/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (94.7% of existing supply circulating); fail inflation < 3%/yr (measured +15.2%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $426M vs $1,243M a year ago (-66%), DeFiLlama Avalanche"
    },
    "q_mech": 1.2,
    "entry": {
@@ -621,8 +621,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-95.6% from ATH (>= 75% down)",
-    "E2": "drawdown -95.6% vs universe median -89.5% (worse)"
+    "E1": "-95.7% from ATH (>= 75% down)",
+    "E2": "drawdown -95.7% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -645,7 +645,7 @@
     "S1": "Listed 2022: has not been through a full bear market yet",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +2.3%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +2.3%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 2.5,
@@ -654,8 +654,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-87.5% from ATH (>= 75% down)",
-    "E2": "drawdown -87.5% vs universe median -89.5% (better)"
+    "E1": "-87.9% from ATH (>= 75% down)",
+    "E2": "drawdown -87.9% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -678,7 +678,7 @@
     "S1": "Listed 2018; Jan-2025 price $0.04467 was 16% of the pre-2022 ATH $0.281",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 2.5,
@@ -688,7 +688,7 @@
    },
    "entry_evidence": {
     "E1": "-98.4% from ATH (>= 75% down)",
-    "E2": "drawdown -98.4% vs universe median -89.5% (worse)"
+    "E2": "drawdown -98.4% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -709,10 +709,10 @@
    },
    "evidence": {
     "S1": "Listed 2017; new all-time high 2024-12-03 after the 2022 bear",
-    "S3": "FDV / annualised revenue = 105x (rev30d $21,822,566)",
-    "S4": "rev30d $21,822,566 vs prior $23,822,943 (-8%); annualised >= 70% of 1y $327,086,080",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.6%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $4,205M vs $4,226M a year ago (-1%), DeFiLlama Tron"
+    "S3": "FDV / annualised revenue = 103x (rev30d $22,264,946)",
+    "S4": "rev30d $22,264,946 vs prior $24,366,294 (-9%); annualised >= 70% of 1y $327,451,348",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.6%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $4,235M vs $4,369M a year ago (-3%), DeFiLlama Tron"
    },
    "q_mech": 7.9,
    "entry": {
@@ -720,8 +720,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-32.8% from ATH (< 75% down)",
-    "E2": "drawdown -32.8% vs universe median -89.5% (better)"
+    "E1": "-32.9% from ATH (< 75% down)",
+    "E2": "drawdown -32.9% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -742,10 +742,10 @@
    },
    "evidence": {
     "S1": "Listed 2021; ATH 2022-01-01 not exceeded and no 2025 recovery price in the top 200",
-    "S3": "FDV / annualised revenue = 20x (rev30d $473,901)",
-    "S4": "Revenue $473,901/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (93.2% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $381M vs $906M a year ago (-58%), DeFiLlama convex-finance"
+    "S3": "FDV / annualised revenue = 19x (rev30d $473,601)",
+    "S4": "Revenue $473,601/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (93.2% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $375M vs $931M a year ago (-60%), DeFiLlama convex-finance"
    },
    "q_mech": 4.2,
    "entry": {
@@ -753,8 +753,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-98.1% from ATH (>= 75% down)",
-    "E2": "drawdown -98.1% vs universe median -89.5% (worse)"
+    "E1": "-98.2% from ATH (>= 75% down)",
+    "E2": "drawdown -98.2% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -777,7 +777,7 @@
     "S1": "Listed 2013; Jan-2025 price $102.4 was 25% of the pre-2022 ATH $410.3",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +1.7%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +1.7%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 2.5,
@@ -786,8 +786,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-89.6% from ATH (>= 75% down)",
-    "E2": "drawdown -89.6% vs universe median -89.5% (worse)"
+    "E1": "-90.2% from ATH (>= 75% down)",
+    "E2": "drawdown -90.2% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -808,10 +808,10 @@
    },
    "evidence": {
     "S1": "Listed 2023: has not been through a full bear market yet",
-    "S3": "FDV / annualised revenue = 617069x (rev30d $897)",
-    "S4": "Revenue $897/30d below the $1M materiality bar",
-    "S5": "fail circ >= 70% (41.6% of existing supply circulating); fail inflation < 3%/yr (measured +6.8%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $408M vs $831M a year ago (-51%), DeFiLlama Sui"
+    "S3": "FDV / annualised revenue = 576100x (rev30d $920)",
+    "S4": "Revenue $920/30d below the $1M materiality bar",
+    "S5": "fail circ >= 70% (41.6% of existing supply circulating); fail inflation < 3%/yr (measured +6.7%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $397M vs $1,010M a year ago (-61%), DeFiLlama Sui"
    },
    "q_mech": 0.0,
    "entry": {
@@ -819,8 +819,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-87.6% from ATH (>= 75% down)",
-    "E2": "drawdown -87.6% vs universe median -89.5% (better)"
+    "E1": "-88.1% from ATH (>= 75% down)",
+    "E2": "drawdown -88.1% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -829,7 +829,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 54
+   "rank": 55
   },
   "SNX": {
    "cells": {
@@ -841,10 +841,10 @@
    },
    "evidence": {
     "S1": "Listed 2018; Jan-2025 price $1.786 was 6% of the pre-2022 ATH $28.53",
-    "S3": "FDV / annualised revenue = 2315x (rev30d $2,986)",
-    "S4": "Revenue $2,986/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (99.9% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $1M vs $65M a year ago (-99%), DeFiLlama synthetix"
+    "S3": "FDV / annualised revenue = 2202x (rev30d $3,054)",
+    "S4": "Revenue $3,054/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (99.9% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $1M vs $70M a year ago (-99%), DeFiLlama synthetix"
    },
    "q_mech": 2.5,
    "entry": {
@@ -853,7 +853,7 @@
    },
    "entry_evidence": {
     "E1": "-99.5% from ATH (>= 75% down)",
-    "E2": "drawdown -99.5% vs universe median -89.5% (worse)"
+    "E2": "drawdown -99.5% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -874,10 +874,10 @@
    },
    "evidence": {
     "S1": "Listed 2017; Jan-2025 price $0.9686 was 31% of the pre-2022 ATH $3.09",
-    "S3": "FDV / annualised revenue = 61770x (rev30d $8,912)",
-    "S4": "Revenue $8,912/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (83.5% of existing supply circulating); ok inflation < 3%/yr (measured +0.9%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $45M vs $178M a year ago (-75%), DeFiLlama Cardano"
+    "S3": "FDV / annualised revenue = 59697x (rev30d $8,875)",
+    "S4": "Revenue $8,875/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (83.5% of existing supply circulating); ok inflation < 3%/yr (measured +0.9%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $44M vs $193M a year ago (-77%), DeFiLlama Cardano"
    },
    "q_mech": 1.2,
    "entry": {
@@ -885,8 +885,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-95.2% from ATH (>= 75% down)",
-    "E2": "drawdown -95.2% vs universe median -89.5% (worse)"
+    "E1": "-95.4% from ATH (>= 75% down)",
+    "E2": "drawdown -95.4% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -907,9 +907,9 @@
    },
    "evidence": {
     "S1": "Listed 2020; Jan-2025 price $6.629 was 12% of the pre-2022 ATH $54.98",
-    "S3": "FDV / annualised revenue = 251602x (rev30d $377)",
-    "S4": "Revenue $377/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +3.3%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S3": "FDV / annualised revenue = 218405x (rev30d $422)",
+    "S4": "Revenue $422/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +3.3%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "TVL series shorter than a year (Polkadot)"
    },
    "q_mech": 1.2,
@@ -919,7 +919,7 @@
    },
    "entry_evidence": {
     "E1": "-98.8% from ATH (>= 75% down)",
-    "E2": "drawdown -98.8% vs universe median -89.5% (worse)"
+    "E2": "drawdown -98.8% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -940,10 +940,10 @@
    },
    "evidence": {
     "S1": "Listed 2019 as MATIC; Jan-2025 price was 15% of the pre-2022 MATIC ATH $2.92",
-    "S3": "FDV / annualised revenue = 69x (rev30d $954,614)",
-    "S4": "Revenue $954,614/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured -2.1%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $574M vs $1,187M a year ago (-52%), DeFiLlama Polygon"
+    "S3": "FDV / annualised revenue = 68x (rev30d $953,858)",
+    "S4": "Revenue $953,858/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured -2.1%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $573M vs $1,208M a year ago (-53%), DeFiLlama Polygon"
    },
    "q_mech": 3.3,
    "entry": {
@@ -951,8 +951,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-94.2% from ATH (>= 75% down)",
-    "E2": "drawdown -94.2% vs universe median -89.5% (worse)"
+    "E1": "-94.3% from ATH (>= 75% down)",
+    "E2": "drawdown -94.3% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -961,31 +961,31 @@
     "G1-G5 gates"
    ],
    "tier": "watch",
-   "rank": 20
+   "rank": 19
   },
   "CRV": {
    "cells": {
     "S1": 0.0,
     "S3": 1.0,
-    "S4": 0.0,
+    "S4": 0.5,
     "S5": 0.0,
     "S8": 0.0
    },
    "evidence": {
     "S1": "Listed 2020; Jan-2025 price $0.8204 was 5% of the pre-2022 ATH $15.37",
-    "S3": "FDV / annualised revenue = 23x (rev30d $1,540,308)",
-    "S4": "rev30d $1,540,308 vs prior $1,823,766 (-16%); annualised >= 70% of 1y $23,798,974",
-    "S5": "fail circ >= 70% (65.2% of existing supply circulating); fail inflation < 3%/yr (measured +10.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $989M vs $2,009M a year ago (-51%), DeFiLlama curve-dex"
+    "S3": "FDV / annualised revenue = 21x (rev30d $1,642,752)",
+    "S4": "rev30d $1,642,752 vs prior $1,861,200 (-12%); annualised >= 70% of 1y $23,929,168",
+    "S5": "fail circ >= 70% (65.3% of existing supply circulating); fail inflation < 3%/yr (measured +9.9%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $981M vs $2,070M a year ago (-53%), DeFiLlama curve-dex"
    },
-   "q_mech": 1.7,
+   "q_mech": 2.5,
    "entry": {
     "E1": 1,
     "E2": 0
    },
    "entry_evidence": {
     "E1": "-98.9% from ATH (>= 75% down)",
-    "E2": "drawdown -98.9% vs universe median -89.5% (worse)"
+    "E2": "drawdown -98.9% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -993,8 +993,8 @@
     "S7 holder concentration",
     "G1-G5 gates"
    ],
-   "tier": "avoid",
-   "rank": 40
+   "tier": "watch",
+   "rank": 30
   },
   "Sonic": {
    "cells": {
@@ -1006,10 +1006,10 @@
    },
    "evidence": {
     "S1": "Listed 2019 as FTM; recovery vs the FTM ATH could not be verified",
-    "S3": "FDV / annualised revenue = 7096x (rev30d $1,514)",
-    "S4": "Revenue $1,514/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (93.1% of existing supply circulating); fail inflation < 3%/yr (measured +55.8%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $11M vs $92M a year ago (-88%), DeFiLlama Sonic"
+    "S3": "FDV / annualised revenue = 7054x (rev30d $1,476)",
+    "S4": "Revenue $1,476/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (93.1% of existing supply circulating); fail inflation < 3%/yr (measured +55.1%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $11M vs $97M a year ago (-89%), DeFiLlama Sonic"
    },
    "q_mech": 1.2,
    "entry": {
@@ -1017,8 +1017,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-97.3% from ATH (>= 75% down)",
-    "E2": "drawdown -97.3% vs universe median -89.5% (worse)"
+    "E1": "-97.4% from ATH (>= 75% down)",
+    "E2": "drawdown -97.4% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1039,10 +1039,10 @@
    },
    "evidence": {
     "S1": "Listed 2021; Jan-2025 price $10.23 was 1% of the pre-2022 ATH $700.6",
-    "S3": "FDV / annualised revenue = 710x (rev30d $127,214)",
-    "S4": "Revenue $127,214/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +2.3%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $7M vs $12M a year ago (-40%), DeFiLlama ICP"
+    "S3": "FDV / annualised revenue = 691x (rev30d $129,703)",
+    "S4": "Revenue $129,703/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +2.3%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $7M vs $12M a year ago (-44%), DeFiLlama ICP"
    },
    "q_mech": 2.5,
    "entry": {
@@ -1051,7 +1051,7 @@
    },
    "entry_evidence": {
     "E1": "-99.7% from ATH (>= 75% down)",
-    "E2": "drawdown -99.7% vs universe median -89.5% (worse)"
+    "E2": "drawdown -99.7% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1060,7 +1060,7 @@
     "G1-G5 gates"
    ],
    "tier": "watch",
-   "rank": 30
+   "rank": 31
   },
   "YFI": {
    "cells": {
@@ -1072,10 +1072,10 @@
    },
    "evidence": {
     "S1": "Listed 2020; ATH 2021-05-11 not exceeded and no 2025 recovery price in the top 200",
-    "S3": "FDV / annualised revenue = 90x (rev30d $53,031)",
-    "S4": "Revenue $53,031/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (97.8% of existing supply circulating); ok inflation < 3%/yr (measured -2.5%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $145M vs $406M a year ago (-64%), DeFiLlama yearn-finance"
+    "S3": "FDV / annualised revenue = 89x (rev30d $52,963)",
+    "S4": "Revenue $52,963/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (97.8% of existing supply circulating); ok inflation < 3%/yr (measured -2.5%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $145M vs $420M a year ago (-65%), DeFiLlama yearn-finance"
    },
    "q_mech": 3.3,
    "entry": {
@@ -1084,7 +1084,7 @@
    },
    "entry_evidence": {
     "E1": "-98.3% from ATH (>= 75% down)",
-    "E2": "drawdown -98.3% vs universe median -89.5% (worse)"
+    "E2": "drawdown -98.3% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1093,7 +1093,7 @@
     "G1-G5 gates"
    ],
    "tier": "watch",
-   "rank": 21
+   "rank": 20
   },
   "COMP": {
    "cells": {
@@ -1105,10 +1105,10 @@
    },
    "evidence": {
     "S1": "Listed 2020; Jan-2025 price $77.22 was 9% of the pre-2022 ATH $854.5",
-    "S3": "FDV / annualised revenue = 46x (rev30d $330,871)",
-    "S4": "Revenue $330,871/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $1,035M vs $1,565M a year ago (-34%), DeFiLlama compound-v3"
+    "S3": "FDV / annualised revenue = 46x (rev30d $323,814)",
+    "S4": "Revenue $323,814/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $1,023M vs $1,649M a year ago (-38%), DeFiLlama compound-v3"
    },
    "q_mech": 4.2,
    "entry": {
@@ -1117,7 +1117,7 @@
    },
    "entry_evidence": {
     "E1": "-97.9% from ATH (>= 75% down)",
-    "E2": "drawdown -97.9% vs universe median -89.5% (worse)"
+    "E2": "drawdown -97.9% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1140,7 +1140,7 @@
     "S1": "Listed 2014; Jan-2025 price $36.84 was 2% of the pre-2022 ATH $1494",
     "S3": "Revenue $0 (source Dash)",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +1.5%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +1.5%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 2.5,
@@ -1149,8 +1149,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-97.6% from ATH (>= 75% down)",
-    "E2": "drawdown -97.6% vs universe median -89.5% (worse)"
+    "E1": "-97.7% from ATH (>= 75% down)",
+    "E2": "drawdown -97.7% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1158,8 +1158,8 @@
     "S7 holder concentration",
     "G1-G5 gates"
    ],
-   "tier": "watch",
-   "rank": 31
+   "tier": "avoid",
+   "rank": 32
   },
   "JUP": {
    "cells": {
@@ -1171,9 +1171,9 @@
    },
    "evidence": {
     "S1": "Listed 2024: has not been through a full bear market yet",
-    "S3": "FDV / annualised revenue = 21x (rev30d $6,420,113)",
-    "S4": "rev30d $6,420,113 vs prior $6,545,713 (-2%); annualised >= 70% of 1y $85,676,674",
-    "S5": "fail circ >= 70% (48.4% of existing supply circulating); ok inflation < 3%/yr (measured -0.1%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S3": "FDV / annualised revenue = 20x (rev30d $6,420,088)",
+    "S4": "rev30d $6,420,088 vs prior $6,566,783 (-2%); annualised >= 70% of 1y $85,644,554",
+    "S5": "fail circ >= 70% (48.4% of existing supply circulating); ok inflation < 3%/yr (measured -0.1%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 2.5,
@@ -1182,8 +1182,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-88.1% from ATH (>= 75% down)",
-    "E2": "drawdown -88.1% vs universe median -89.5% (better)"
+    "E1": "-88.9% from ATH (>= 75% down)",
+    "E2": "drawdown -88.9% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1192,7 +1192,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 32
+   "rank": 33
   },
   "XRP": {
    "cells": {
@@ -1204,19 +1204,19 @@
    },
    "evidence": {
     "S1": "Listed 2013; new all-time high 2025-07-17 after the 2022 bear",
-    "S3": "FDV / annualised revenue = 174519x (rev30d $45,011)",
-    "S4": "Revenue $45,011/30d below the $1M materiality bar",
-    "S5": "fail circ >= 70% (63.5% of existing supply circulating); fail inflation < 3%/yr (measured +5.4%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $30M vs $68M a year ago (-56%), DeFiLlama XRPL"
+    "S3": "FDV / annualised revenue = 168872x (rev30d $44,509)",
+    "S4": "Revenue $44,509/30d below the $1M materiality bar",
+    "S5": "fail circ >= 70% (63.5% of existing supply circulating); fail inflation < 3%/yr (measured +5.3%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $30M vs $72M a year ago (-59%), DeFiLlama XRPL"
    },
    "q_mech": 3.3,
    "entry": {
-    "E1": 0,
+    "E1": 1,
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-74.2% from ATH (< 75% down)",
-    "E2": "drawdown -74.2% vs universe median -89.5% (better)"
+    "E1": "-75.3% from ATH (>= 75% down)",
+    "E2": "drawdown -75.3% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1225,7 +1225,7 @@
     "G1-G5 gates"
    ],
    "tier": "watch",
-   "rank": 22
+   "rank": 21
   },
   "MORPHO": {
    "cells": {
@@ -1239,8 +1239,8 @@
     "S1": "Listed 2024: has not been through a full bear market yet",
     "S3": "Revenue $0 (source Morpho Blue, Morpho Midnight)",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (70.6% of existing supply circulating); fail inflation < 3%/yr (measured +10.9%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $9,495M vs $5,555M a year ago (+71%), DeFiLlama morpho-blue"
+    "S5": "ok circ >= 70% (70.6% of existing supply circulating); fail inflation < 3%/yr (measured +10.8%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $9,314M vs $5,860M a year ago (+59%), DeFiLlama morpho-blue"
    },
    "q_mech": 0.8,
    "entry": {
@@ -1248,8 +1248,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-62.5% from ATH (< 75% down)",
-    "E2": "drawdown -62.5% vs universe median -89.5% (better)"
+    "E1": "-64.2% from ATH (< 75% down)",
+    "E2": "drawdown -64.2% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1258,31 +1258,31 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 53
+   "rank": 54
   },
   "SEI": {
    "cells": {
     "S1": 0.0,
     "S3": 0.0,
     "S4": 0.0,
-    "S5": 0.0,
+    "S5": 0.5,
     "S8": 0.0
    },
    "evidence": {
     "S1": "Listed 2023: has not been through a full bear market yet",
-    "S3": "FDV / annualised revenue = 81026x (rev30d $375)",
-    "S4": "Revenue $375/30d below the $1M materiality bar",
-    "S5": "fail circ >= 70% (67.3% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $18M vs $178M a year ago (-90%), DeFiLlama Sei"
+    "S3": "FDV / annualised revenue = 75274x (rev30d $352)",
+    "S4": "Revenue $352/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (73.1% of existing supply circulating); ok inflation < 3%/yr (measured -0.0%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $17M vs $189M a year ago (-91%), DeFiLlama Sei"
    },
-   "q_mech": 0.0,
+   "q_mech": 1.2,
    "entry": {
     "E1": 1,
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-96.8% from ATH (>= 75% down)",
-    "E2": "drawdown -96.8% vs universe median -89.5% (worse)"
+    "E1": "-97.0% from ATH (>= 75% down)",
+    "E2": "drawdown -97.0% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1291,7 +1291,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 55
+   "rank": 49
   },
   "ZEC": {
    "cells": {
@@ -1305,17 +1305,17 @@
     "S1": "Listed 2016; Jan-2025 price $48 was 2% of the pre-2022 ATH $3192",
     "S3": "Revenue $0 (source Zcash)",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +3.9%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +3.9%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 1.2,
    "entry": {
-    "E1": 0,
+    "E1": 1,
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-74.8% from ATH (< 75% down)",
-    "E2": "drawdown -74.8% vs universe median -89.5% (better)"
+    "E1": "-77.2% from ATH (>= 75% down)",
+    "E2": "drawdown -77.2% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1324,7 +1324,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 49
+   "rank": 50
   },
   "TON": {
    "cells": {
@@ -1336,10 +1336,10 @@
    },
    "evidence": {
     "S1": "Listed 2021; new all-time high 2024-06-14 after the 2022 bear",
-    "S3": "FDV / annualised revenue = 13838x (rev30d $30,912)",
-    "S4": "Revenue $30,912/30d below the $1M materiality bar",
-    "S5": "fail circ >= 70% (54.8% of existing supply circulating); fail inflation < 3%/yr (measured +18.3%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $51M vs $80M a year ago (-37%), DeFiLlama TON"
+    "S3": "FDV / annualised revenue = 12748x (rev30d $31,804)",
+    "S4": "Revenue $31,804/30d below the $1M materiality bar",
+    "S5": "fail circ >= 70% (54.8% of existing supply circulating); fail inflation < 3%/yr (measured +18.2%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $46M vs $82M a year ago (-44%), DeFiLlama TON"
    },
    "q_mech": 3.3,
    "entry": {
@@ -1347,8 +1347,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-88.3% from ATH (>= 75% down)",
-    "E2": "drawdown -88.3% vs universe median -89.5% (better)"
+    "E1": "-88.9% from ATH (>= 75% down)",
+    "E2": "drawdown -88.9% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1357,7 +1357,7 @@
     "G1-G5 gates"
    ],
    "tier": "watch",
-   "rank": 23
+   "rank": 22
   },
   "EGLD": {
    "cells": {
@@ -1371,8 +1371,8 @@
     "S1": "Listed 2020; Jan-2025 price $32.87 was 6% of the pre-2022 ATH $545.6",
     "S3": "Revenue $0 (source MultiversX)",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +7.7%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $11M vs $22M a year ago (-51%), DeFiLlama MultiversX"
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); fail inflation < 3%/yr (measured +7.7%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $10M vs $23M a year ago (-56%), DeFiLlama MultiversX"
    },
    "q_mech": 1.2,
    "entry": {
@@ -1381,7 +1381,7 @@
    },
    "entry_evidence": {
     "E1": "-99.6% from ATH (>= 75% down)",
-    "E2": "drawdown -99.6% vs universe median -89.5% (worse)"
+    "E2": "drawdown -99.6% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1390,7 +1390,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 50
+   "rank": 51
   },
   "WLD": {
    "cells": {
@@ -1404,7 +1404,7 @@
     "S1": "Listed 2023: has not been through a full bear market yet",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "fail circ >= 70% (38.2% of existing supply circulating); fail inflation < 3%/yr (measured +21.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S5": "fail circ >= 70% (38.2% of existing supply circulating); fail inflation < 3%/yr (measured +21.0%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 0.0,
@@ -1413,8 +1413,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-97.9% from ATH (>= 75% down)",
-    "E2": "drawdown -97.9% vs universe median -89.5% (worse)"
+    "E1": "-98.0% from ATH (>= 75% down)",
+    "E2": "drawdown -98.0% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1437,8 +1437,8 @@
     "S1": "Listed 2025: has not been through a full bear market yet",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (70.3% of existing supply circulating); fail inflation < 3%/yr (measured +43.8%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $1M vs $152M a year ago (-99%), DeFiLlama Plume Mainnet"
+    "S5": "ok circ >= 70% (70.3% of existing supply circulating); fail inflation < 3%/yr (measured +43.2%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $1M vs $157M a year ago (-99%), DeFiLlama Plume Mainnet"
    },
    "q_mech": 0.0,
    "entry": {
@@ -1446,8 +1446,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-95.7% from ATH (>= 75% down)",
-    "E2": "drawdown -95.7% vs universe median -89.5% (worse)"
+    "E1": "-96.0% from ATH (>= 75% down)",
+    "E2": "drawdown -96.0% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1470,7 +1470,7 @@
     "S1": "Listed 2025: has not been through a full bear market yet",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "fail circ >= 70% (24.1% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S5": "fail circ >= 70% (24.1% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 0.0,
@@ -1479,8 +1479,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-94.6% from ATH (>= 75% down)",
-    "E2": "drawdown -94.6% vs universe median -89.5% (worse)"
+    "E1": "-94.5% from ATH (>= 75% down)",
+    "E2": "drawdown -94.5% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1501,9 +1501,9 @@
    },
    "evidence": {
     "S1": "Listed 2024: has not been through a full bear market yet",
-    "S3": "FDV / annualised revenue = 1119x (rev30d $26,249)",
-    "S4": "Revenue $26,249/30d below the $1M materiality bar",
-    "S5": "fail circ >= 70% (65.8% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S3": "FDV / annualised revenue = 1114x (rev30d $25,925)",
+    "S4": "Revenue $25,925/30d below the $1M materiality bar",
+    "S5": "fail circ >= 70% (65.8% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
     "S8": "TVL series shorter than a year (virtuals-protocol)"
    },
    "q_mech": 0.0,
@@ -1512,8 +1512,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-93.0% from ATH (>= 75% down)",
-    "E2": "drawdown -93.0% vs universe median -89.5% (worse)"
+    "E1": "-93.2% from ATH (>= 75% down)",
+    "E2": "drawdown -93.2% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1536,8 +1536,8 @@
     "S1": "Listed 2010; new all-time high 2025-10-06 after the 2022 bear",
     "S3": "Revenue $0 (source Bitcoin)",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.8%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $1,407M vs $5,989M a year ago (-77%), DeFiLlama Bitcoin"
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.8%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $853M vs $6,296M a year ago (-86%), DeFiLlama Bitcoin"
    },
    "q_mech": 5.8,
    "entry": {
@@ -1545,8 +1545,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-52.7% from ATH (< 75% down)",
-    "E2": "drawdown -52.7% vs universe median -89.5% (better)"
+    "E1": "-54.8% from ATH (< 75% down)",
+    "E2": "drawdown -54.8% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1567,9 +1567,9 @@
    },
    "evidence": {
     "S1": "Listed 2025: has not been through a full bear market yet",
-    "S3": "FDV / annualised revenue = 139x (rev30d $1,192,961)",
-    "S4": "rev30d $1,192,961 vs prior $1,039,471 (+15%); annualised >= 70% of 1y $5,213,793",
-    "S5": "fail circ >= 70% (60.7% of existing supply circulating); fail inflation < 3%/yr (measured +13.1%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S3": "FDV / annualised revenue = 124x (rev30d $1,196,787)",
+    "S4": "rev30d $1,196,787 vs prior $1,044,112 (+15%); annualised >= 70% of 1y $5,240,410",
+    "S5": "fail circ >= 70% (60.7% of existing supply circulating); fail inflation < 3%/yr (measured +13.2%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 1.7,
@@ -1578,8 +1578,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-29.1% from ATH (< 75% down)",
-    "E2": "drawdown -29.1% vs universe median -89.5% (better)"
+    "E1": "-36.4% from ATH (< 75% down)",
+    "E2": "drawdown -36.4% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1600,10 +1600,10 @@
    },
    "evidence": {
     "S1": "Listed 2021; new all-time high 2024-04-11 after the 2022 bear",
-    "S3": "FDV / annualised revenue = 51x (rev30d $541,894)",
-    "S4": "Revenue $541,894/30d below the $1M materiality bar",
-    "S5": "fail circ >= 70% (61.9% of existing supply circulating); fail inflation < 3%/yr (measured +3.2%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $773M vs $3,427M a year ago (-77%), DeFiLlama pendle"
+    "S3": "FDV / annualised revenue = 50x (rev30d $537,179)",
+    "S4": "Revenue $537,179/30d below the $1M materiality bar",
+    "S5": "fail circ >= 70% (61.9% of existing supply circulating); fail inflation < 3%/yr (measured +3.1%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $766M vs $3,578M a year ago (-79%), DeFiLlama pendle"
    },
    "q_mech": 4.2,
    "entry": {
@@ -1611,8 +1611,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-84.2% from ATH (>= 75% down)",
-    "E2": "drawdown -84.2% vs universe median -89.5% (better)"
+    "E1": "-84.7% from ATH (>= 75% down)",
+    "E2": "drawdown -84.7% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1635,8 +1635,8 @@
     "S1": "Listed 2023: has not been through a full bear market yet",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "fail circ >= 70% (37.1% of existing supply circulating); ok inflation < 3%/yr (measured -87.1%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $58M vs $208M a year ago (-72%), DeFiLlama aerodrome-slipstream"
+    "S5": "fail circ >= 70% (37.2% of existing supply circulating); ok inflation < 3%/yr (measured -85.1%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $56M vs $222M a year ago (-75%), DeFiLlama aerodrome-slipstream"
    },
    "q_mech": 0.0,
    "entry": {
@@ -1644,8 +1644,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-50.2% from ATH (< 75% down)",
-    "E2": "drawdown -50.2% vs universe median -89.5% (better)"
+    "E1": "-53.9% from ATH (< 75% down)",
+    "E2": "drawdown -53.9% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1666,10 +1666,10 @@
    },
    "evidence": {
     "S1": "Listed 2021; Jan-2025 price $4.669 was 28% of the pre-2022 ATH $16.83",
-    "S3": "FDV / annualised revenue = 36x (rev30d $1,705,549)",
-    "S4": "rev30d $1,705,549 vs prior $2,119,029 (-20%); annualised >= 70% of 1y $25,498,479",
-    "S5": "fail circ >= 70% (48.6% of existing supply circulating); ok inflation < 3%/yr (measured +0.4%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $792M vs $1,408M a year ago (-44%), DeFiLlama raydium"
+    "S3": "FDV / annualised revenue = 34x (rev30d $1,726,122)",
+    "S4": "rev30d $1,726,122 vs prior $2,102,518 (-18%); annualised >= 70% of 1y $25,512,410",
+    "S5": "fail circ >= 70% (48.6% of existing supply circulating); ok inflation < 3%/yr (measured +0.4%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $754M vs $1,521M a year ago (-50%), DeFiLlama raydium"
    },
    "q_mech": 1.7,
    "entry": {
@@ -1677,8 +1677,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-92.2% from ATH (>= 75% down)",
-    "E2": "drawdown -92.2% vs universe median -89.5% (worse)"
+    "E1": "-92.5% from ATH (>= 75% down)",
+    "E2": "drawdown -92.5% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1695,23 +1695,23 @@
     "S3": 1.0,
     "S4": 0.0,
     "S5": 0.0,
-    "S8": 1.0
+    "S8": 0.5
    },
    "evidence": {
     "S1": "Listed 2025: has not been through a full bear market yet",
-    "S3": "FDV / annualised revenue = 5x (rev30d $36,877,645)",
-    "S4": "rev30d $36,877,645 vs prior $58,841,884 (-37%); annualised >= 70% of 1y $484,896,154",
-    "S5": "fail circ >= 70% (42.9% of existing supply circulating); ok inflation < 3%/yr (measured -67.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $255M vs $205M a year ago (+24%), DeFiLlama pumpswap"
+    "S3": "FDV / annualised revenue = 5x (rev30d $37,617,821)",
+    "S4": "rev30d $37,617,821 vs prior $57,981,678 (-35%); annualised >= 70% of 1y $485,748,588",
+    "S5": "fail circ >= 70% (42.9% of existing supply circulating); ok inflation < 3%/yr (measured -66.4%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $240M vs $223M a year ago (+7%), DeFiLlama pumpswap"
    },
-   "q_mech": 2.5,
+   "q_mech": 2.1,
    "entry": {
     "E1": 0,
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-67.5% from ATH (< 75% down)",
-    "E2": "drawdown -67.5% vs universe median -89.5% (better)"
+    "E1": "-69.3% from ATH (< 75% down)",
+    "E2": "drawdown -69.3% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1720,7 +1720,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 33
+   "rank": 38
   },
   "LDO": {
    "cells": {
@@ -1732,10 +1732,10 @@
    },
    "evidence": {
     "S1": "Listed 2021; Jan-2025 price $1.563 was 21% of the pre-2022 ATH $7.3",
-    "S3": "FDV / annualised revenue = 9x (rev30d $2,216,480)",
-    "S4": "rev30d $2,216,480 vs prior $3,086,816 (-28%); annualised >= 70% of 1y $30,996,334",
-    "S5": "ok circ >= 70% (82.3% of existing supply circulating); ok inflation < 3%/yr (measured -5.9%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $16,107M vs $25,789M a year ago (-38%), DeFiLlama lido"
+    "S3": "FDV / annualised revenue = 9x (rev30d $2,194,029)",
+    "S4": "rev30d $2,194,029 vs prior $3,068,838 (-29%); annualised >= 70% of 1y $30,964,862",
+    "S5": "ok circ >= 70% (82.3% of existing supply circulating); ok inflation < 3%/yr (measured -5.8%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $15,340M vs $25,967M a year ago (-41%), DeFiLlama lido"
    },
    "q_mech": 2.9,
    "entry": {
@@ -1743,8 +1743,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-96.8% from ATH (>= 75% down)",
-    "E2": "drawdown -96.8% vs universe median -89.5% (worse)"
+    "E1": "-96.9% from ATH (>= 75% down)",
+    "E2": "drawdown -96.9% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1765,10 +1765,10 @@
    },
    "evidence": {
     "S1": "Listed 2024: has not been through a full bear market yet",
-    "S3": "FDV / annualised revenue = 775x (rev30d $168,244)",
-    "S4": "Revenue $168,244/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (90.0% of existing supply circulating); fail inflation < 3%/yr (measured +148.3%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $4,844M vs $7,072M a year ago (-32%), DeFiLlama ethena-usde"
+    "S3": "FDV / annualised revenue = 720x (rev30d $173,792)",
+    "S4": "Revenue $173,792/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (90.0% of existing supply circulating); fail inflation < 3%/yr (measured +146.5%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $4,821M vs $7,025M a year ago (-31%), DeFiLlama ethena-usde"
    },
    "q_mech": 1.2,
    "entry": {
@@ -1776,8 +1776,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-93.1% from ATH (>= 75% down)",
-    "E2": "drawdown -93.1% vs universe median -89.5% (worse)"
+    "E1": "-93.4% from ATH (>= 75% down)",
+    "E2": "drawdown -93.4% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1786,7 +1786,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 51
+   "rank": 52
   },
   "ONDO": {
    "cells": {
@@ -1800,7 +1800,7 @@
     "S1": "Listed 2024: has not been through a full bear market yet",
     "S3": "Revenue $0 (source Ondo Yield Assets)",
     "S4": "No revenue data",
-    "S5": "fail circ >= 70% (48.7% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S5": "fail circ >= 70% (48.7% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 0.0,
@@ -1809,8 +1809,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-87.0% from ATH (>= 75% down)",
-    "E2": "drawdown -87.0% vs universe median -89.5% (better)"
+    "E1": "-87.5% from ATH (>= 75% down)",
+    "E2": "drawdown -87.5% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1833,7 +1833,7 @@
     "S1": "Listed 2019; new all-time high 2026-05-04 after the 2022 bear",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (93.4% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S5": "ok circ >= 70% (93.4% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
     "S8": "No TVL series on DeFiLlama for this token"
    },
    "q_mech": 5.8,
@@ -1842,8 +1842,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-12.0% from ATH (< 75% down)",
-    "E2": "drawdown -12.0% vs universe median -89.5% (better)"
+    "E1": "-12.1% from ATH (< 75% down)",
+    "E2": "drawdown -12.1% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1864,10 +1864,10 @@
    },
    "evidence": {
     "S1": "Listed 2019; new all-time high 2025-10-04 after the 2022 bear",
-    "S3": "FDV / annualised revenue = 3746x (rev30d $40,330)",
-    "S4": "Revenue $40,330/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $289M vs $20M a year ago (+1322%), DeFiLlama X Layer"
+    "S3": "FDV / annualised revenue = 3683x (rev30d $40,237)",
+    "S4": "Revenue $40,237/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.0%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $286M vs $22M a year ago (+1191%), DeFiLlama X Layer"
    },
    "q_mech": 6.7,
    "entry": {
@@ -1875,8 +1875,8 @@
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-62.3% from ATH (< 75% down)",
-    "E2": "drawdown -62.3% vs universe median -89.5% (better)"
+    "E1": "-63.0% from ATH (< 75% down)",
+    "E2": "drawdown -63.0% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1897,10 +1897,10 @@
    },
    "evidence": {
     "S1": "Listed 2023: has not been through a full bear market yet",
-    "S3": "FDV / annualised revenue = 1417x (rev30d $67,961)",
-    "S4": "Revenue $67,961/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (70.0% of existing supply circulating); fail inflation < 3%/yr (measured +21.0%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $1,198M vs $2,690M a year ago (-55%), DeFiLlama Arbitrum"
+    "S3": "FDV / annualised revenue = 1405x (rev30d $68,597)",
+    "S4": "Revenue $68,597/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (70.0% of existing supply circulating); fail inflation < 3%/yr (measured +20.8%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $1,203M vs $2,906M a year ago (-59%), DeFiLlama Arbitrum"
    },
    "q_mech": 0.0,
    "entry": {
@@ -1909,7 +1909,7 @@
    },
    "entry_evidence": {
     "E1": "-95.2% from ATH (>= 75% down)",
-    "E2": "drawdown -95.2% vs universe median -89.5% (worse)"
+    "E2": "drawdown -95.2% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1926,23 +1926,23 @@
     "S3": 0.0,
     "S4": 0.0,
     "S5": 0.0,
-    "S8": 1.0
+    "S8": 0.5
    },
    "evidence": {
     "S1": "Listed 2014; Jan-2025 price $0.4226 was 48% of the pre-2022 ATH $0.8756",
-    "S3": "FDV / annualised revenue = 21891x (rev30d $23,357)",
-    "S4": "Revenue $23,357/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (71.0% of existing supply circulating); fail inflation < 3%/yr (measured +8.9%/yr from 83 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
-    "S8": "TVL $176M vs $151M a year ago (+17%), DeFiLlama Stellar"
+    "S3": "FDV / annualised revenue = 20450x (rev30d $23,876)",
+    "S4": "Revenue $23,876/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (71.0% of existing supply circulating); fail inflation < 3%/yr (measured +8.9%/yr from 84 days of snapshots); fail unlocks < 10% (unlock schedule not verified mechanically)",
+    "S8": "TVL $174M vs $160M a year ago (+9%), DeFiLlama Stellar"
    },
-   "q_mech": 2.5,
+   "q_mech": 2.1,
    "entry": {
     "E1": 1,
     "E2": 1
    },
    "entry_evidence": {
-    "E1": "-86.0% from ATH (>= 75% down)",
-    "E2": "drawdown -86.0% vs universe median -89.5% (better)"
+    "E1": "-86.6% from ATH (>= 75% down)",
+    "E2": "drawdown -86.6% vs universe median -90.1% (better)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1951,7 +1951,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 34
+   "rank": 39
   },
   "BCH": {
    "cells": {
@@ -1965,8 +1965,8 @@
     "S1": "Listed 2017; Jan-2025 price $447.8 was 12% of the pre-2022 ATH $3786",
     "S3": "Revenue $0 (source Bitcoincash)",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.8%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $5M vs $9M a year ago (-50%), DeFiLlama Bitcoincash"
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +0.8%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $5M vs $10M a year ago (-54%), DeFiLlama Bitcoincash"
    },
    "q_mech": 2.5,
    "entry": {
@@ -1974,8 +1974,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-94.4% from ATH (>= 75% down)",
-    "E2": "drawdown -94.4% vs universe median -89.5% (worse)"
+    "E1": "-94.6% from ATH (>= 75% down)",
+    "E2": "drawdown -94.6% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -1984,7 +1984,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 35
+   "rank": 34
   },
   "ETC": {
    "cells": {
@@ -1998,8 +1998,8 @@
     "S1": "Listed 2016; Jan-2025 price $25.26 was 15% of the pre-2022 ATH $167.1",
     "S3": "No protocol revenue on DeFiLlama",
     "S4": "No revenue data",
-    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +2.9%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $0M vs $0M a year ago (-74%), DeFiLlama Ethereum Classic"
+    "S5": "ok circ >= 70% (100.0% of existing supply circulating); ok inflation < 3%/yr (measured +2.9%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $0M vs $0M a year ago (-64%), DeFiLlama Ethereum Classic"
    },
    "q_mech": 2.5,
    "entry": {
@@ -2007,8 +2007,8 @@
     "E2": 0
    },
    "entry_evidence": {
-    "E1": "-96.6% from ATH (>= 75% down)",
-    "E2": "drawdown -96.6% vs universe median -89.5% (worse)"
+    "E1": "-96.8% from ATH (>= 75% down)",
+    "E2": "drawdown -96.8% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -2017,7 +2017,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 36
+   "rank": 35
   },
   "XTZ": {
    "cells": {
@@ -2029,10 +2029,10 @@
    },
    "evidence": {
     "S1": "Listed 2018; Jan-2025 price $1.258 was 14% of the pre-2022 ATH $9.12",
-    "S3": "FDV / annualised revenue = 9365x (rev30d $2,261)",
-    "S4": "Revenue $2,261/30d below the $1M materiality bar",
-    "S5": "ok circ >= 70% (98.2% of existing supply circulating); ok inflation < 3%/yr (measured +2.8%/yr from 83 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
-    "S8": "TVL $18M vs $31M a year ago (-41%), DeFiLlama Tezos"
+    "S3": "FDV / annualised revenue = 9115x (rev30d $2,304)",
+    "S4": "Revenue $2,304/30d below the $1M materiality bar",
+    "S5": "ok circ >= 70% (98.2% of existing supply circulating); ok inflation < 3%/yr (measured +2.8%/yr from 84 days of snapshots); ok unlocks < 10% (provable: <10% of supply is non-circulating)",
+    "S8": "TVL $18M vs $32M a year ago (-42%), DeFiLlama Tezos"
    },
    "q_mech": 2.5,
    "entry": {
@@ -2041,7 +2041,7 @@
    },
    "entry_evidence": {
     "E1": "-97.5% from ATH (>= 75% down)",
-    "E2": "drawdown -97.5% vs universe median -89.5% (worse)"
+    "E2": "drawdown -97.5% vs universe median -90.1% (worse)"
    },
    "judgment_cells": [
     "S2 value accrual",
@@ -2050,7 +2050,7 @@
     "G1-G5 gates"
    ],
    "tier": "avoid",
-   "rank": 37
+   "rank": 36
   }
  }
 }
