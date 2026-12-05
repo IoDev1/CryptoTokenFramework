@@ -1,8 +1,8 @@
 {
  "first_date": "2026-09-10",
- "latest": "2026-12-04",
- "days": 85,
- "snapshots": 79,
+ "latest": "2026-12-05",
+ "days": 86,
+ "snapshots": 80,
  "tokens": {
   "HBAR": {
    "series": [
@@ -13,8 +13,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.04793557,
+     "date": "2026-12-05",
+     "price": 0.04515344,
      "score": 8.5,
      "tier": "watch"
     }
@@ -25,8 +25,8 @@
     "score": 8.5,
     "tier": "watch"
    },
-   "now": 0.04793557,
-   "ret_pct": -36.2,
+   "now": 0.04515344,
+   "ret_pct": -39.9,
    "current": "watch",
    "changes": 0
   },
@@ -39,8 +39,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.229268,
+     "date": "2026-12-05",
+     "price": 0.1816,
      "score": 6.5,
      "tier": "avoid"
     }
@@ -51,8 +51,8 @@
     "score": 6.5,
     "tier": "avoid"
    },
-   "now": 0.229268,
-   "ret_pct": -12.6,
+   "now": 0.1816,
+   "ret_pct": -30.8,
    "current": "avoid",
    "changes": 0
   },
@@ -65,8 +65,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 1.19,
+     "date": "2026-12-05",
+     "price": 0.986718,
      "score": 7.0,
      "tier": "avoid"
     }
@@ -77,8 +77,8 @@
     "score": 7.0,
     "tier": "avoid"
    },
-   "now": 1.19,
-   "ret_pct": -16.2,
+   "now": 0.986718,
+   "ret_pct": -30.5,
    "current": "avoid",
    "changes": 0
   },
@@ -91,8 +91,8 @@
      "tier": "core"
     },
     {
-     "date": "2026-12-04",
-     "price": 88.42,
+     "date": "2026-12-05",
+     "price": 73.67,
      "score": 10.0,
      "tier": "core"
     }
@@ -103,8 +103,8 @@
     "score": 10.0,
     "tier": "core"
    },
-   "now": 88.42,
-   "ret_pct": -27.9,
+   "now": 73.67,
+   "ret_pct": -39.9,
    "current": "core",
    "changes": 0
   },
@@ -123,8 +123,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 132.6,
+     "date": "2026-12-05",
+     "price": 110.82,
      "score": 4.5,
      "tier": "avoid"
     }
@@ -135,8 +135,8 @@
     "score": 5.0,
     "tier": "avoid"
    },
-   "now": 132.6,
-   "ret_pct": 102.5,
+   "now": 110.82,
+   "ret_pct": 69.3,
    "current": "avoid",
    "changes": 0
   },
@@ -155,8 +155,8 @@
      "tier": "core"
     },
     {
-     "date": "2026-12-04",
-     "price": 65.21,
+     "date": "2026-12-05",
+     "price": 55.39,
      "score": 10.5,
      "tier": "core"
     }
@@ -167,8 +167,8 @@
     "score": 10.0,
     "tier": "core"
    },
-   "now": 65.21,
-   "ret_pct": -34.7,
+   "now": 55.39,
+   "ret_pct": -44.5,
    "current": "core",
    "changes": 0
   },
@@ -181,8 +181,8 @@
      "tier": "core"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.21763,
+     "date": "2026-12-05",
+     "price": 0.176603,
      "score": 10.0,
      "tier": "core"
     }
@@ -193,8 +193,8 @@
     "score": 10.0,
     "tier": "core"
    },
-   "now": 0.21763,
-   "ret_pct": -41.7,
+   "now": 0.176603,
+   "ret_pct": -52.7,
    "current": "core",
    "changes": 0
   },
@@ -207,8 +207,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.097168,
+     "date": "2026-12-05",
+     "price": 0.085474,
      "score": 3.0,
      "tier": "avoid"
     }
@@ -219,8 +219,8 @@
     "score": 3.0,
     "tier": "avoid"
    },
-   "now": 0.097168,
-   "ret_pct": -33.0,
+   "now": 0.085474,
+   "ret_pct": -41.1,
    "current": "avoid",
    "changes": 0
   },
@@ -233,8 +233,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.25322,
+     "date": "2026-12-05",
+     "price": 0.214086,
      "score": 5.0,
      "tier": "avoid"
     }
@@ -245,8 +245,8 @@
     "score": 5.0,
     "tier": "avoid"
    },
-   "now": 0.25322,
-   "ret_pct": -27.4,
+   "now": 0.214086,
+   "ret_pct": -38.6,
    "current": "avoid",
    "changes": 0
   },
@@ -259,8 +259,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 9.17,
+     "date": "2026-12-05",
+     "price": 8.79,
      "score": 6.5,
      "tier": "avoid"
     }
@@ -271,8 +271,8 @@
     "score": 6.5,
     "tier": "avoid"
    },
-   "now": 9.17,
-   "ret_pct": -0.3,
+   "now": 8.79,
+   "ret_pct": -4.5,
    "current": "avoid",
    "changes": 0
   },
@@ -285,8 +285,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 80.29,
+     "date": "2026-12-05",
+     "price": 67.88,
      "score": 9.0,
      "tier": "watch"
     }
@@ -297,8 +297,8 @@
     "score": 9.0,
     "tier": "watch"
    },
-   "now": 80.29,
-   "ret_pct": -27.8,
+   "now": 67.88,
+   "ret_pct": -39.0,
    "current": "watch",
    "changes": 0
   },
@@ -317,8 +317,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.120191,
+     "date": "2026-12-05",
+     "price": 0.095683,
      "score": 7.0,
      "tier": "avoid"
     }
@@ -329,8 +329,8 @@
     "score": 7.5,
     "tier": "avoid"
    },
-   "now": 0.120191,
-   "ret_pct": -18.9,
+   "now": 0.095683,
+   "ret_pct": -35.4,
    "current": "avoid",
    "changes": 0
   },
@@ -343,8 +343,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.112515,
+     "date": "2026-12-05",
+     "price": 0.106884,
      "score": 4.5,
      "tier": "avoid"
     }
@@ -355,8 +355,8 @@
     "score": 4.5,
     "tier": "avoid"
    },
-   "now": 0.112515,
-   "ret_pct": -37.0,
+   "now": 0.106884,
+   "ret_pct": -40.1,
    "current": "avoid",
    "changes": 0
   },
@@ -369,8 +369,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 198.88,
+     "date": "2026-12-05",
+     "price": 151.73,
      "score": 8.0,
      "tier": "watch"
     }
@@ -381,8 +381,8 @@
     "score": 8.0,
     "tier": "watch"
    },
-   "now": 198.88,
-   "ret_pct": -12.4,
+   "now": 151.73,
+   "ret_pct": -33.2,
    "current": "watch",
    "changes": 0
   },
@@ -395,8 +395,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 5.13,
+     "date": "2026-12-05",
+     "price": 4.14,
      "score": 6.0,
      "tier": "avoid"
     }
@@ -407,8 +407,8 @@
     "score": 6.0,
     "tier": "avoid"
    },
-   "now": 5.13,
-   "ret_pct": -33.5,
+   "now": 4.14,
+   "ret_pct": -46.4,
    "current": "avoid",
    "changes": 0
   },
@@ -421,8 +421,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.210951,
+     "date": "2026-12-05",
+     "price": 0.178682,
      "score": 7.0,
      "tier": "avoid"
     }
@@ -433,8 +433,8 @@
     "score": 7.0,
     "tier": "avoid"
    },
-   "now": 0.210951,
-   "ret_pct": -19.6,
+   "now": 0.178682,
+   "ret_pct": -31.9,
    "current": "avoid",
    "changes": 0
   },
@@ -453,8 +453,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 167.62,
+     "date": "2026-12-05",
+     "price": 141.5,
      "score": 7.0,
      "tier": "avoid"
     }
@@ -465,8 +465,8 @@
     "score": 6.5,
     "tier": "avoid"
    },
-   "now": 167.62,
-   "ret_pct": -30.2,
+   "now": 141.5,
+   "ret_pct": -41.1,
    "current": "avoid",
    "changes": 0
   },
@@ -479,8 +479,8 @@
      "tier": "core"
     },
     {
-     "date": "2026-12-04",
-     "price": 1573.49,
+     "date": "2026-12-05",
+     "price": 1312.25,
      "score": 10.5,
      "tier": "core"
     }
@@ -491,8 +491,8 @@
     "score": 10.5,
     "tier": "core"
    },
-   "now": 1573.49,
-   "ret_pct": -36.1,
+   "now": 1312.25,
+   "ret_pct": -46.7,
    "current": "core",
    "changes": 0
   },
@@ -505,8 +505,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.04761477,
+     "date": "2026-12-05",
+     "price": 0.04115125,
      "score": 9.5,
      "tier": "watch"
     }
@@ -517,8 +517,8 @@
     "score": 9.5,
     "tier": "watch"
    },
-   "now": 0.04761477,
-   "ret_pct": -20.9,
+   "now": 0.04115125,
+   "ret_pct": -31.6,
    "current": "watch",
    "changes": 0
   },
@@ -531,8 +531,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 329.54,
+     "date": "2026-12-05",
+     "price": 244.2,
      "score": 9.5,
      "tier": "watch"
     }
@@ -543,8 +543,8 @@
     "score": 9.5,
     "tier": "watch"
    },
-   "now": 329.54,
-   "ret_pct": -36.2,
+   "now": 244.2,
+   "ret_pct": -52.7,
    "current": "watch",
    "changes": 0
   },
@@ -557,8 +557,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 6.28,
+     "date": "2026-12-05",
+     "price": 4.62,
      "score": 5.5,
      "tier": "avoid"
     }
@@ -569,8 +569,8 @@
     "score": 5.5,
     "tier": "avoid"
    },
-   "now": 6.28,
-   "ret_pct": 4.8,
+   "now": 4.62,
+   "ret_pct": -22.9,
    "current": "avoid",
    "changes": 0
   },
@@ -583,8 +583,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 3.31,
+     "date": "2026-12-05",
+     "price": 2.64,
      "score": 6.0,
      "tier": "avoid"
     }
@@ -595,8 +595,8 @@
     "score": 6.0,
     "tier": "avoid"
    },
-   "now": 3.31,
-   "ret_pct": 32.4,
+   "now": 2.64,
+   "ret_pct": 5.6,
    "current": "avoid",
    "changes": 0
   },
@@ -609,8 +609,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 4.24,
+     "date": "2026-12-05",
+     "price": 3.62,
      "score": 9.5,
      "tier": "watch"
     }
@@ -621,8 +621,8 @@
     "score": 9.5,
     "tier": "watch"
    },
-   "now": 4.24,
-   "ret_pct": -29.9,
+   "now": 3.62,
+   "ret_pct": -40.2,
    "current": "watch",
    "changes": 0
   },
@@ -635,8 +635,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 62.91,
+     "date": "2026-12-05",
+     "price": 57.37,
      "score": 8.0,
      "tier": "watch"
     }
@@ -647,8 +647,8 @@
     "score": 8.0,
     "tier": "watch"
    },
-   "now": 62.91,
-   "ret_pct": -21.8,
+   "now": 57.37,
+   "ret_pct": -28.7,
    "current": "watch",
    "changes": 0
   },
@@ -661,8 +661,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 8.46,
+     "date": "2026-12-05",
+     "price": 7.12,
      "score": 9.5,
      "tier": "watch"
     }
@@ -673,8 +673,8 @@
     "score": 9.5,
     "tier": "watch"
    },
-   "now": 8.46,
-   "ret_pct": -27.3,
+   "now": 7.12,
+   "ret_pct": -38.8,
    "current": "watch",
    "changes": 0
   },
@@ -687,8 +687,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.117638,
+     "date": "2026-12-05",
+     "price": 0.092903,
      "score": 4.5,
      "tier": "avoid"
     }
@@ -699,8 +699,8 @@
     "score": 4.5,
     "tier": "avoid"
    },
-   "now": 0.117638,
-   "ret_pct": -28.6,
+   "now": 0.092903,
+   "ret_pct": -43.6,
    "current": "avoid",
    "changes": 0
   },
@@ -713,8 +713,8 @@
      "tier": "core"
     },
     {
-     "date": "2026-12-04",
-     "price": 505.05,
+     "date": "2026-12-05",
+     "price": 419.8,
      "score": 10.5,
      "tier": "core"
     }
@@ -725,8 +725,8 @@
     "score": 10.5,
     "tier": "core"
    },
-   "now": 505.05,
-   "ret_pct": -29.2,
+   "now": 419.8,
+   "ret_pct": -41.1,
    "current": "core",
    "changes": 0
   },
@@ -739,8 +739,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.070233,
+     "date": "2026-12-05",
+     "price": 0.062783,
      "score": 6.5,
      "tier": "avoid"
     }
@@ -751,8 +751,8 @@
     "score": 6.5,
     "tier": "avoid"
    },
-   "now": 0.070233,
-   "ret_pct": -29.4,
+   "now": 0.062783,
+   "ret_pct": -36.9,
    "current": "avoid",
    "changes": 0
   },
@@ -765,8 +765,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 6.07,
+     "date": "2026-12-05",
+     "price": 5.23,
      "score": 4.0,
      "tier": "avoid"
     }
@@ -777,8 +777,8 @@
     "score": 4.0,
     "tier": "avoid"
    },
-   "now": 6.07,
-   "ret_pct": -20.2,
+   "now": 5.23,
+   "ret_pct": -31.3,
    "current": "avoid",
    "changes": 0
   },
@@ -791,8 +791,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.02391868,
+     "date": "2026-12-05",
+     "price": 0.0204438,
      "score": 8.0,
      "tier": "watch"
     }
@@ -803,8 +803,8 @@
     "score": 8.0,
     "tier": "watch"
    },
-   "now": 0.02391868,
-   "ret_pct": -35.1,
+   "now": 0.0204438,
+   "ret_pct": -44.5,
    "current": "watch",
    "changes": 0
   },
@@ -817,8 +817,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.00425467,
+     "date": "2026-12-05",
+     "price": 0.00357014,
      "score": 8.0,
      "tier": "watch"
     }
@@ -829,8 +829,8 @@
     "score": 8.0,
     "tier": "watch"
    },
-   "now": 0.00425467,
-   "ret_pct": -46.3,
+   "now": 0.00357014,
+   "ret_pct": -54.9,
    "current": "watch",
    "changes": 0
   },
@@ -843,8 +843,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.282274,
+     "date": "2026-12-05",
+     "price": 0.255236,
      "score": 8.5,
      "tier": "watch"
     }
@@ -855,8 +855,8 @@
     "score": 8.5,
     "tier": "watch"
    },
-   "now": 0.282274,
-   "ret_pct": -16.9,
+   "now": 0.255236,
+   "ret_pct": -24.8,
    "current": "watch",
    "changes": 0
   },
@@ -869,8 +869,8 @@
      "tier": "core"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.99393,
+     "date": "2026-12-05",
+     "price": 0.795156,
      "score": 10.0,
      "tier": "core"
     }
@@ -881,8 +881,8 @@
     "score": 10.0,
     "tier": "core"
    },
-   "now": 0.99393,
-   "ret_pct": -52.4,
+   "now": 0.795156,
+   "ret_pct": -62.0,
    "current": "core",
    "changes": 0
   },
@@ -895,8 +895,8 @@
      "tier": "core"
     },
     {
-     "date": "2026-12-04",
-     "price": 39.16,
+     "date": "2026-12-05",
+     "price": 31.96,
      "score": 10.0,
      "tier": "core"
     }
@@ -907,8 +907,8 @@
     "score": 10.0,
     "tier": "core"
    },
-   "now": 39.16,
-   "ret_pct": -25.2,
+   "now": 31.96,
+   "ret_pct": -38.9,
    "current": "core",
    "changes": 0
   },
@@ -921,8 +921,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.632332,
+     "date": "2026-12-05",
+     "price": 0.539959,
      "score": 5.0,
      "tier": "avoid"
     }
@@ -933,8 +933,8 @@
     "score": 5.0,
     "tier": "avoid"
    },
-   "now": 0.632332,
-   "ret_pct": -14.4,
+   "now": 0.539959,
+   "ret_pct": -26.9,
    "current": "avoid",
    "changes": 0
   },
@@ -947,8 +947,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.13077,
+     "date": "2026-12-05",
+     "price": 0.105184,
      "score": 4.5,
      "tier": "avoid"
     }
@@ -959,8 +959,8 @@
     "score": 4.5,
     "tier": "avoid"
    },
-   "now": 0.13077,
-   "ret_pct": -37.1,
+   "now": 0.105184,
+   "ret_pct": -49.4,
    "current": "avoid",
    "changes": 0
   },
@@ -973,8 +973,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.138706,
+     "date": "2026-12-05",
+     "price": 0.118898,
      "score": 8.5,
      "tier": "watch"
     }
@@ -985,8 +985,8 @@
     "score": 8.5,
     "tier": "watch"
    },
-   "now": 0.138706,
-   "ret_pct": -33.8,
+   "now": 0.118898,
+   "ret_pct": -43.3,
    "current": "watch",
    "changes": 0
   },
@@ -999,8 +999,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.594393,
+     "date": "2026-12-05",
+     "price": 0.486081,
      "score": 7.0,
      "tier": "avoid"
     }
@@ -1011,8 +1011,8 @@
     "score": 7.0,
     "tier": "avoid"
    },
-   "now": 0.594393,
-   "ret_pct": -46.0,
+   "now": 0.486081,
+   "ret_pct": -55.8,
    "current": "avoid",
    "changes": 0
   },
@@ -1025,8 +1025,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.067089,
+     "date": "2026-12-05",
+     "price": 0.058094,
      "score": 9.5,
      "tier": "watch"
     }
@@ -1037,8 +1037,8 @@
     "score": 9.5,
     "tier": "watch"
    },
-   "now": 0.067089,
-   "ret_pct": -28.3,
+   "now": 0.058094,
+   "ret_pct": -37.9,
    "current": "watch",
    "changes": 0
   },
@@ -1051,8 +1051,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.15059,
+     "date": "2026-12-05",
+     "price": 0.124777,
      "score": 6.5,
      "tier": "avoid"
     }
@@ -1063,8 +1063,8 @@
     "score": 6.5,
     "tier": "avoid"
    },
-   "now": 0.15059,
-   "ret_pct": -56.1,
+   "now": 0.124777,
+   "ret_pct": -63.7,
    "current": "avoid",
    "changes": 0
   },
@@ -1077,8 +1077,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.02777436,
+     "date": "2026-12-05",
+     "price": 0.02191329,
      "score": 4.5,
      "tier": "avoid"
     }
@@ -1089,8 +1089,8 @@
     "score": 4.5,
     "tier": "avoid"
    },
-   "now": 0.02777436,
-   "ret_pct": 3.7,
+   "now": 0.02191329,
+   "ret_pct": -18.2,
    "current": "avoid",
    "changes": 0
   },
@@ -1103,8 +1103,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 1.8,
+     "date": "2026-12-05",
+     "price": 1.46,
      "score": 5.0,
      "tier": "avoid"
     }
@@ -1115,8 +1115,8 @@
     "score": 5.0,
     "tier": "avoid"
    },
-   "now": 1.8,
-   "ret_pct": -34.8,
+   "now": 1.46,
+   "ret_pct": -47.1,
    "current": "avoid",
    "changes": 0
   },
@@ -1129,8 +1129,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 1512.44,
+     "date": "2026-12-05",
+     "price": 1255.87,
      "score": 7.5,
      "tier": "avoid"
     }
@@ -1141,8 +1141,8 @@
     "score": 7.5,
     "tier": "avoid"
    },
-   "now": 1512.44,
-   "ret_pct": -29.7,
+   "now": 1255.87,
+   "ret_pct": -41.6,
    "current": "avoid",
    "changes": 0
   },
@@ -1155,8 +1155,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 17.42,
+     "date": "2026-12-05",
+     "price": 12.08,
      "score": 8.0,
      "tier": "watch"
     }
@@ -1167,8 +1167,8 @@
     "score": 8.0,
     "tier": "watch"
    },
-   "now": 17.42,
-   "ret_pct": -14.4,
+   "now": 12.08,
+   "ret_pct": -40.6,
    "current": "watch",
    "changes": 0
   },
@@ -1181,8 +1181,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 31.67,
+     "date": "2026-12-05",
+     "price": 26.59,
      "score": 8.0,
      "tier": "watch"
     }
@@ -1193,8 +1193,8 @@
     "score": 8.0,
     "tier": "watch"
    },
-   "now": 31.67,
-   "ret_pct": -43.4,
+   "now": 26.59,
+   "ret_pct": -52.5,
    "current": "watch",
    "changes": 0
   },
@@ -1207,8 +1207,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.227502,
+     "date": "2026-12-05",
+     "price": 0.177508,
      "score": 8.5,
      "tier": "watch"
     }
@@ -1219,8 +1219,8 @@
     "score": 8.5,
     "tier": "watch"
    },
-   "now": 0.227502,
-   "ret_pct": 1.0,
+   "now": 0.177508,
+   "ret_pct": -21.2,
    "current": "watch",
    "changes": 0
   },
@@ -1233,8 +1233,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.816917,
+     "date": "2026-12-05",
+     "price": 0.719348,
      "score": 5.0,
      "tier": "avoid"
     }
@@ -1245,8 +1245,8 @@
     "score": 5.0,
     "tier": "avoid"
    },
-   "now": 0.816917,
-   "ret_pct": -39.5,
+   "now": 0.719348,
+   "ret_pct": -46.7,
    "current": "avoid",
    "changes": 0
   },
@@ -1259,8 +1259,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 1.6,
+     "date": "2026-12-05",
+     "price": 1.29,
      "score": 6.5,
      "tier": "avoid"
     }
@@ -1271,8 +1271,8 @@
     "score": 6.5,
     "tier": "avoid"
    },
-   "now": 1.6,
-   "ret_pct": -30.4,
+   "now": 1.29,
+   "ret_pct": -43.9,
    "current": "avoid",
    "changes": 0
   },
@@ -1285,8 +1285,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.03335415,
+     "date": "2026-12-05",
+     "price": 0.02779972,
      "score": 4.0,
      "tier": "avoid"
     }
@@ -1297,8 +1297,8 @@
     "score": 4.0,
     "tier": "avoid"
    },
-   "now": 0.03335415,
-   "ret_pct": -25.4,
+   "now": 0.02779972,
+   "ret_pct": -37.8,
    "current": "avoid",
    "changes": 0
   },
@@ -1311,8 +1311,8 @@
      "tier": "watch"
     },
     {
-     "date": "2026-12-04",
-     "price": 916.82,
+     "date": "2026-12-05",
+     "price": 793.37,
      "score": 8.0,
      "tier": "watch"
     }
@@ -1323,8 +1323,8 @@
     "score": 8.0,
     "tier": "watch"
    },
-   "now": 916.82,
-   "ret_pct": -19.0,
+   "now": 793.37,
+   "ret_pct": -29.9,
    "current": "watch",
    "changes": 0
   },
@@ -1337,8 +1337,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.83013,
+     "date": "2026-12-05",
+     "price": 0.725241,
      "score": 5.0,
      "tier": "avoid"
     }
@@ -1349,8 +1349,8 @@
     "score": 5.0,
     "tier": "avoid"
    },
-   "now": 0.83013,
-   "ret_pct": -38.5,
+   "now": 0.725241,
+   "ret_pct": -46.3,
    "current": "avoid",
    "changes": 0
   },
@@ -1363,8 +1363,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 2.03,
+     "date": "2026-12-05",
+     "price": 1.72,
      "score": 4.5,
      "tier": "avoid"
     }
@@ -1375,8 +1375,8 @@
     "score": 4.5,
     "tier": "avoid"
    },
-   "now": 2.03,
-   "ret_pct": -59.3,
+   "now": 1.72,
+   "ret_pct": -65.5,
    "current": "avoid",
    "changes": 0
   },
@@ -1389,8 +1389,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.22581,
+     "date": "2026-12-05",
+     "price": 0.184252,
      "score": 4.0,
      "tier": "avoid"
     }
@@ -1401,8 +1401,8 @@
     "score": 4.0,
     "tier": "avoid"
    },
-   "now": 0.22581,
-   "ret_pct": -44.0,
+   "now": 0.184252,
+   "ret_pct": -54.3,
    "current": "avoid",
    "changes": 0
   },
@@ -1421,8 +1421,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.00976053,
+     "date": "2026-12-05",
+     "price": 0.0082835,
      "score": 5.0,
      "tier": "avoid"
     }
@@ -1433,8 +1433,8 @@
     "score": 3.5,
     "tier": "avoid"
    },
-   "now": 0.00976053,
-   "ret_pct": -23.9,
+   "now": 0.0082835,
+   "ret_pct": -35.4,
    "current": "avoid",
    "changes": 0
   },
@@ -1447,8 +1447,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.144783,
+     "date": "2026-12-05",
+     "price": 0.108344,
      "score": 4.0,
      "tier": "avoid"
     }
@@ -1459,8 +1459,8 @@
     "score": 4.0,
     "tier": "avoid"
    },
-   "now": 0.144783,
-   "ret_pct": -51.7,
+   "now": 0.108344,
+   "ret_pct": -63.9,
    "current": "avoid",
    "changes": 0
   },
@@ -1473,8 +1473,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.319571,
+     "date": "2026-12-05",
+     "price": 0.247749,
      "score": 3.5,
      "tier": "avoid"
     }
@@ -1485,8 +1485,8 @@
     "score": 3.5,
     "tier": "avoid"
    },
-   "now": 0.319571,
-   "ret_pct": -49.8,
+   "now": 0.247749,
+   "ret_pct": -61.1,
    "current": "avoid",
    "changes": 0
   },
@@ -1499,8 +1499,8 @@
      "tier": "core"
     },
     {
-     "date": "2026-12-04",
-     "price": 51556,
+     "date": "2026-12-05",
+     "price": 42932,
      "score": 10.0,
      "tier": "core"
     }
@@ -1511,8 +1511,8 @@
     "score": 10.0,
     "tier": "core"
    },
-   "now": 51556,
-   "ret_pct": -33.2,
+   "now": 42932,
+   "ret_pct": -44.3,
    "current": "core",
    "changes": 0
   },
@@ -1525,8 +1525,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 22.53,
+     "date": "2026-12-05",
+     "price": 23.23,
      "score": 5.5,
      "tier": "avoid"
     }
@@ -1537,8 +1537,8 @@
     "score": 5.5,
     "tier": "avoid"
    },
-   "now": 22.53,
-   "ret_pct": -11.4,
+   "now": 23.23,
+   "ret_pct": -8.7,
    "current": "avoid",
    "changes": 0
   },
@@ -1557,8 +1557,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 1.12,
+     "date": "2026-12-05",
+     "price": 0.893977,
      "score": 7.5,
      "tier": "avoid"
     }
@@ -1569,8 +1569,8 @@
     "score": 7.0,
     "tier": "avoid"
    },
-   "now": 1.12,
-   "ret_pct": -44.8,
+   "now": 0.893977,
+   "ret_pct": -56.0,
    "current": "avoid",
    "changes": 0
   },
@@ -1583,8 +1583,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.358487,
+     "date": "2026-12-05",
+     "price": 0.292669,
      "score": 7.0,
      "tier": "avoid"
     }
@@ -1595,8 +1595,8 @@
     "score": 7.0,
     "tier": "avoid"
    },
-   "now": 0.358487,
-   "ret_pct": -35.2,
+   "now": 0.292669,
+   "ret_pct": -47.1,
    "current": "avoid",
    "changes": 0
   },
@@ -1609,8 +1609,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 1.25,
+     "date": "2026-12-05",
+     "price": 1.024,
      "score": 6.0,
      "tier": "avoid"
     }
@@ -1621,8 +1621,8 @@
     "score": 6.0,
     "tier": "avoid"
    },
-   "now": 1.25,
-   "ret_pct": -7.4,
+   "now": 1.024,
+   "ret_pct": -24.1,
    "current": "avoid",
    "changes": 0
   },
@@ -1635,8 +1635,8 @@
      "tier": "avoid"
     },
     {
-     "date": "2026-12-04",
-     "price": 0.00258265,
+     "date": "2026-12-05",
+     "price": 0.002136,
      "score": 7.5,
      "tier": "avoid"
     }
@@ -1647,8 +1647,8 @@
     "score": 7.5,
     "tier": "avoid"
    },
-   "now": 0.00258265,
-   "ret_pct": -34.0,
+   "now": 0.002136,
+   "ret_pct": -45.4,
    "current": "avoid",
    "changes": 0
   }
@@ -1656,17 +1656,17 @@
  "baskets": {
   "core": {
    "n": 8,
-   "avg_ret_pct": -35.0
+   "avg_ret_pct": -46.3
   },
   "watch": {
    "n": 17,
-   "avg_ret_pct": -26.4
+   "avg_ret_pct": -38.5
   },
   "avoid": {
    "n": 37,
-   "avg_ret_pct": -23.7
+   "avg_ret_pct": -36.2
   }
  },
- "btc_ret_pct": -33.2,
+ "btc_ret_pct": -44.3,
  "calls": []
 }
