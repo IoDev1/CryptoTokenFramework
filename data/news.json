@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "source": "Outlet RSS (CoinDesk, Cointelegraph, Decrypt, The Block, DL News, The Defiant, CryptoSlate, BeInCrypto), last 14 days",
  "tokens": {
   "HBAR": {
@@ -10,7 +10,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "STX": {
@@ -40,7 +40,7 @@
      "FC6",
      "FC3"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "RENDER": {
@@ -51,11 +51,17 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "AAVE": {
    "items": [
+    {
+     "title": "LlamaRisk Proposes Reopening WETH Loans on Aave V3",
+     "source": "The Defiant",
+     "date": "2026-12-07",
+     "url": "https://thedefiant.io/news/defi/llamarisk-proposes-reopening-weth-loans-on-aave-v3"
+    },
     {
      "title": "Aave USDC Borrow Rate Rises After 350 Million Exit",
      "source": "The Defiant",
@@ -97,12 +103,6 @@
      "source": "The Defiant",
      "date": "2026-12-04",
      "url": "https://thedefiant.io/news/defi/aave-s-savings-app-is-open-on-ios-and-android"
-    },
-    {
-     "title": "Aave App Adds USDC and USDT Deposits From Solana",
-     "source": "The Defiant",
-     "date": "2026-12-03",
-     "url": "https://thedefiant.io/news/defi/aave-app-adds-usdc-and-usdt-deposits-from-solana"
     }
    ],
    "opinion": {
@@ -117,6 +117,12 @@
      6
     ],
     "cited_items": [
+     {
+      "title": "LlamaRisk Proposes Reopening WETH Loans on Aave V3",
+      "url": "https://thedefiant.io/news/defi/llamarisk-proposes-reopening-weth-loans-on-aave-v3",
+      "source": "The Defiant",
+      "date": "2026-12-07"
+     },
      {
       "title": "Aave USDC Borrow Rate Rises After 350 Million Exit",
       "url": "https://thedefiant.io/news/defi/aave-usdc-borrow-rate-rises-after-350-million-exit",
@@ -146,16 +152,10 @@
       "url": "https://thedefiant.io/news/defi/aave-founder-reports-511-million-in-collateral-seized",
       "source": "The Defiant",
       "date": "2026-12-05"
-     },
-     {
-      "title": "Liquidators Receive About 40,287 WETH From Two Aave Loans",
-      "url": "https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans",
-      "source": "The Defiant",
-      "date": "2026-12-05"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "QNT": {
@@ -166,11 +166,17 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "SOL": {
    "items": [
+    {
+     "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+     "source": "The Block",
+     "date": "2026-12-07",
+     "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134"
+    },
     {
      "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
      "source": "CryptoSlate",
@@ -212,12 +218,6 @@
      "source": "The Defiant",
      "date": "2026-12-03",
      "url": "https://thedefiant.io/news/blockchains/solana-targets-march-2027-for-post-quantum-asset-security"
-    },
-    {
-     "title": "Solana Moves to Retire V0 Transactions, With No Date Set",
-     "source": "The Defiant",
-     "date": "2026-12-02",
-     "url": "https://thedefiant.io/news/blockchains/solana-moves-to-retire-v0-transactions-with-no-date-set"
     }
    ],
    "opinion": {
@@ -230,26 +230,26 @@
     ],
     "cited_items": [
      {
-      "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
-      "url": "https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
-      "source": "CryptoSlate",
-      "date": "2026-12-05"
-     },
-     {
-      "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+      "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+      "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
       "source": "The Block",
-      "date": "2026-12-03"
+      "date": "2026-12-07"
      },
      {
-      "title": "Superstate Launches APRIME Credit Fund on Solana",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/superstate-launches-aprime-credit-fund-on-solana",
+      "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
+      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "2026-12-04"
+     },
+     {
+      "title": "Aave App Adds USDC and USDT Deposits From Solana",
+      "url": "https://thedefiant.io/news/defi/aave-app-adds-usdc-and-usdt-deposits-from-solana",
       "source": "The Defiant",
       "date": "2026-12-03"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "TAO": {
@@ -289,11 +289,35 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "ETH": {
    "items": [
+    {
+     "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+     "source": "Decrypt",
+     "date": "2026-12-07",
+     "url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash"
+    },
+    {
+     "title": "BN254 explained: What Ethereum\u2019s warning means for crypto",
+     "source": "Cointelegraph",
+     "date": "2026-12-07",
+     "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security",
+     "source": "The Defiant",
+     "date": "2026-12-07",
+     "url": "https://thedefiant.io/news/security/buterin-says-ethereum-is-fast-tracking-hash-based-security"
+    },
+    {
+     "title": "Ethlabs Maps a Path to Post-Quantum Ethereum Accounts",
+     "source": "The Defiant",
+     "date": "2026-12-07",
+     "url": "https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts"
+    },
     {
      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
      "source": "Decrypt",
@@ -317,30 +341,6 @@
      "source": "CryptoSlate",
      "date": "2026-12-06",
      "url": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans/"
-    },
-    {
-     "title": "LlamaRisk Seeks to Halt New WETH Loans on Aave V3\u2019s Ethereum Core",
-     "source": "The Defiant",
-     "date": "2026-12-05",
-     "url": "https://thedefiant.io/news/defi/llamarisk-seeks-to-halt-new-weth-loans-on-aave-v3-s-ethereum-core"
-    },
-    {
-     "title": "Ether Hits Lowest Coinbase Price Since January 2023",
-     "source": "The Defiant",
-     "date": "2026-12-05",
-     "url": "https://thedefiant.io/news/markets/ether-hits-lowest-coinbase-price-since-january-2023"
-    },
-    {
-     "title": "Ether Hits Lowest Since January 2023 on Coinbase",
-     "source": "The Defiant",
-     "date": "2026-12-05",
-     "url": "https://thedefiant.io/news/markets/ether-hits-lowest-since-january-2023-on-coinbase"
-    },
-    {
-     "title": "Monero Drops 24% as Bitcoin, Ether and Zcash Slide",
-     "source": "The Defiant",
-     "date": "2026-12-05",
-     "url": "https://thedefiant.io/news/markets/monero-drops-24-as-bitcoin-ether-and-zcash-slide"
     }
    ],
    "opinion": {
@@ -351,16 +351,16 @@
     ],
     "cited_items": [
      {
-      "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
-      "url": "https://thedefiant.io/news/security/ethereum-foundation-urges-tornado-cash-withdrawals",
-      "source": "The Defiant",
-      "date": "2026-12-06"
+      "title": "BN254 explained: What Ethereum\u2019s warning means for crypto",
+      "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "2026-12-07"
      }
     ],
     "filters": [
      "FB1"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "SKY": {
@@ -371,7 +371,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "XMR": {
@@ -463,7 +463,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "INJ": {
@@ -483,7 +483,7 @@
     "filters": [
      "FC4"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "NEAR": {
@@ -494,7 +494,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "UNI": {
@@ -505,11 +505,23 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "HYPE": {
    "items": [
+    {
+     "title": "Hyperliquid Posts Record Revenue as Bitcoin Slides",
+     "source": "The Defiant",
+     "date": "2026-12-07",
+     "url": "https://thedefiant.io/news/defi/hyperliquid-posts-record-revenue-as-bitcoin-slides"
+    },
+    {
+     "title": "Fidelity Files for US Spot Hyperliquid and NEAR Funds",
+     "source": "The Defiant",
+     "date": "2026-12-06",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-us-spot-hyperliquid-and-near-funds"
+    },
     {
      "title": "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027",
      "source": "Cointelegraph",
@@ -545,18 +557,6 @@
      "source": "The Block",
      "date": "2026-12-01",
      "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272"
-    },
-    {
-     "title": "Paradigm Discloses 7.3% Stake in Hyperliquid Strategies",
-     "source": "The Defiant",
-     "date": "2026-11-30",
-     "url": "https://thedefiant.io/news/tokens/paradigm-discloses-7-3-stake-in-hyperliquid-strategies"
-    },
-    {
-     "title": "Why Is Hyperliquid (HYPE) Price Outperforming the Crypto Market Today?",
-     "source": "BeInCrypto",
-     "date": "2026-11-27",
-     "url": "https://beincrypto.com/hyperliquid-price-outpaces-bitcoin-franklin-etf/"
     }
    ],
    "opinion": {
@@ -568,22 +568,22 @@
     ],
     "cited_items": [
      {
-      "title": "Fidelity Confirms Delaware Filing for Hyperliquid Trust",
-      "url": "https://thedefiant.io/converge/markets/fidelity-confirms-delaware-filing-for-hyperliquid-trust",
-      "source": "The Defiant",
-      "date": "2026-12-02"
+      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+      "source": "The Block",
+      "date": "2026-12-04"
      },
      {
-      "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+      "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
       "source": "The Block",
-      "date": "2026-12-02"
+      "date": "2026-12-04"
      }
     ],
     "filters": [
      "FA1"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "LINK": {
@@ -635,7 +635,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "FET": {
@@ -646,7 +646,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "BNB": {
@@ -736,7 +736,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "Canton": {
@@ -763,7 +763,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "AVAX": {
@@ -790,7 +790,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "KAS": {
@@ -801,7 +801,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "VET": {
@@ -812,7 +812,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "TRX": {
@@ -823,7 +823,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "CVX": {
@@ -850,7 +850,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "LTC": {
@@ -868,11 +868,17 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "SUI": {
    "items": [
+    {
+     "title": "Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
+     "source": "The Defiant",
+     "date": "2026-12-06",
+     "url": "https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing"
+    },
     {
      "title": "Sui Says It\u2019s Speeding Up Post-Quantum Plans After NSA Advisory",
      "source": "The Defiant",
@@ -905,9 +911,16 @@
      1,
      2,
      3,
-     4
+     4,
+     5
     ],
     "cited_items": [
+     {
+      "title": "Sui Testnet Patch Prepares Post-Quantum Mainnet Signing",
+      "url": "https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing",
+      "source": "The Defiant",
+      "date": "2026-12-06"
+     },
      {
       "title": "Sui Says It\u2019s Speeding Up Post-Quantum Plans After NSA Advisory",
       "url": "https://thedefiant.io/news/blockchains/sui-says-it-s-speeding-up-post-quantum-plans-after-nsa-advisory",
@@ -934,7 +947,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "SNX": {
@@ -947,7 +960,7 @@
     "filters": [
      "FC4"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "ADA": {
@@ -1000,7 +1013,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "DOT": {
@@ -1011,11 +1024,17 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "POL": {
    "items": [
+    {
+     "title": "What Comes After the DEX? TxFlow, Polygon, and Hacken Weigh In on the Future of On-Chain Finance",
+     "source": "BeInCrypto",
+     "date": "2026-12-07",
+     "url": "https://beincrypto.com/future-of-defi-on-chain-finance/"
+    },
     {
      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase\u2019s Base",
      "source": "Decrypt",
@@ -1064,6 +1083,12 @@
     ],
     "cited_items": [
      {
+      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase\u2019s Base",
+      "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+      "source": "Decrypt",
+      "date": "2026-12-03"
+     },
+     {
       "title": "Polygon Extends Its Bank-to-Stablecoin Payment Stack to Base",
       "url": "https://thedefiant.io/converge/tradfi-and-fintech/polygon-extends-bank-to-stablecoin-payment-stack-to-base",
       "source": "The Defiant",
@@ -1076,27 +1101,27 @@
       "date": "2026-12-02"
      },
      {
-      "title": "Polygon Sets Salvador Testnet Fork for POL Recovery",
-      "url": "https://thedefiant.io/news/blockchains/polygon-sets-salvador-testnet-fork-for-pol-recovery",
+      "title": "Polygon PoS Plans 'Mini-Blocks' for Faster Inclusion",
+      "url": "https://thedefiant.io/news/blockchains/polygon-pos-plans-mini-blocks-for-faster-inclusion",
       "source": "The Defiant",
-      "date": "2026-12-01"
-     },
-     {
-      "title": "Polygon Says Agglayer v1.0 Cuts Ethereum Transfer Waits",
-      "url": "https://thedefiant.io/news/infrastructure/polygon-says-agglayer-v1-0-cuts-ethereum-transfer-waits",
-      "source": "The Defiant",
-      "date": "2026-11-23"
+      "date": "2026-11-24"
      }
     ],
     "filters": [
      "FC1",
      "FC4"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "CRV": {
    "items": [
+    {
+     "title": "Vitalik Buterin Sees Hope for Crypto Security Against AI, With One Elliptic Curve Catch",
+     "source": "BeInCrypto",
+     "date": "2026-12-07",
+     "url": "https://beincrypto.com/vitalik-buterin-ai-crypto-security-elliptic-curve/"
+    },
     {
      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
      "source": "Decrypt",
@@ -1142,14 +1167,14 @@
     ],
     "cited_items": [
      {
-      "title": "Convex TVL Falls 33%, More Than Twice Curve's Decline",
-      "url": "https://thedefiant.io/news/defi/convex-tvl-falls-33-more-than-twice-curve-s-decline",
+      "title": "stUSDS Seller Accepts Roughly 11% Discount on Curve",
+      "url": "https://thedefiant.io/news/defi/stusds-seller-accepts-roughly-11-discount-on-curve",
       "source": "The Defiant",
       "date": "2026-11-25"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "Sonic": {
@@ -1160,7 +1185,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "ICP": {
@@ -1171,7 +1196,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "YFI": {
@@ -1182,7 +1207,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "COMP": {
@@ -1193,7 +1218,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "DASH": {
@@ -1204,7 +1229,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "JUP": {
@@ -1222,7 +1247,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "XRP": {
@@ -1319,7 +1344,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "MORPHO": {
@@ -1400,7 +1425,7 @@
      "FA3",
      "FC3"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "SEI": {
@@ -1418,7 +1443,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "ZEC": {
@@ -1522,7 +1547,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "TON": {
@@ -1535,7 +1560,7 @@
     "filters": [
      "FC3"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "EGLD": {
@@ -1546,7 +1571,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "WLD": {
@@ -1557,7 +1582,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "PLUME": {
@@ -1584,7 +1609,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "KAITO": {
@@ -1595,7 +1620,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "VIRTUAL": {
@@ -1606,11 +1631,47 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "BTC": {
    "items": [
+    {
+     "title": "Wuille Proposes a Quantum Fallback for New Bitcoin Outputs",
+     "source": "The Defiant",
+     "date": "2026-12-07",
+     "url": "https://thedefiant.io/news/security/wuille-proposes-a-quantum-fallback-for-new-bitcoin-outputs"
+    },
+    {
+     "title": "Bitcoin\u2019s biggest problem after the quantum crash may no longer be the sellers",
+     "source": "CryptoSlate",
+     "date": "2026-12-07",
+     "url": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/"
+    },
+    {
+     "title": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
+     "source": "BeInCrypto",
+     "date": "2026-12-07",
+     "url": "https://beincrypto.com/cz-bitcoin-stablecoins-woo-kiyosaki-exit/"
+    },
+    {
+     "title": "The race to break Bitcoin\u2019s cryptography now has a real time leaderboard",
+     "source": "CryptoSlate",
+     "date": "2026-12-07",
+     "url": "https://cryptoslate.com/where-im-watching-the-daily-challenge-to-break-bitcoins-signature-math/"
+    },
+    {
+     "title": "Tesla Stock Crashes as SpaceX Merger Talks End\u2014What Happens to Their $1.4 Billion in Bitcoin?",
+     "source": "Decrypt",
+     "date": "2026-12-07",
+     "url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin"
+    },
+    {
+     "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+     "source": "Decrypt",
+     "date": "2026-12-07",
+     "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan"
+    },
     {
      "title": "Bitcoin options imply a $12,000 range for Friday\u2019s post-Fed expiry",
      "source": "CryptoSlate",
@@ -1622,42 +1683,6 @@
      "source": "The Defiant",
      "date": "2026-12-06",
      "url": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17"
-    },
-    {
-     "title": "Bitcoin\u2019s drop below $50,000 tests Nakamoto\u2019s new hedge on its Kraken loan",
-     "source": "CryptoSlate",
-     "date": "2026-12-06",
-     "url": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/"
-    },
-    {
-     "title": "Elon Musk Agrees Bitcoin is \u2018Extremely Safe\u2019 From Quantum and AI Encryption Risk",
-     "source": "BeInCrypto",
-     "date": "2026-12-06",
-     "url": "https://beincrypto.com/elon-musk-bitcoin-security-quantum-proof-test/"
-    },
-    {
-     "title": "OpenAI and Anthropic Confirm Secret Encryption Flaws. Bitcoin at Risk?",
-     "source": "BeInCrypto",
-     "date": "2026-12-06",
-     "url": "https://beincrypto.com/openai-anthropic-encryption-flaws-bitcoin-exposed/"
-    },
-    {
-     "title": "Galaxy Links Early Bitcoin Moves to Craig Wright Rebuttal",
-     "source": "The Defiant",
-     "date": "2026-12-06",
-     "url": "https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal"
-    },
-    {
-     "title": "Bitcoin heads into Fed week with a quarter-point hike nearly priced in",
-     "source": "CryptoSlate",
-     "date": "2026-12-05",
-     "url": "https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/"
-    },
-    {
-     "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-     "source": "Decrypt",
-     "date": "2026-12-05",
-     "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe"
     }
    ],
    "opinion": {
@@ -1669,20 +1694,20 @@
     ],
     "cited_items": [
      {
-      "title": "Bitcoin Rebounds Above $47,000, Ether Rises Nearly 17%",
-      "url": "https://thedefiant.io/news/markets/bitcoin-rebounds-above-47-000-ether-rises-nearly-17",
-      "source": "The Defiant",
-      "date": "2026-12-06"
+      "title": "Bitcoin\u2019s biggest problem after the quantum crash may no longer be the sellers",
+      "url": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
+      "source": "CryptoSlate",
+      "date": "2026-12-07"
      },
      {
-      "title": "Bitcoin\u2019s drop below $50,000 tests Nakamoto\u2019s new hedge on its Kraken loan",
-      "url": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
-      "source": "CryptoSlate",
-      "date": "2026-12-06"
+      "title": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
+      "url": "https://beincrypto.com/cz-bitcoin-stablecoins-woo-kiyosaki-exit/",
+      "source": "BeInCrypto",
+      "date": "2026-12-07"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "VVV": {
@@ -1722,7 +1747,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "PENDLE": {
@@ -1733,7 +1758,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "AERO": {
@@ -1747,7 +1772,7 @@
      "FC3",
      "FB2"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "RAY": {
@@ -1758,7 +1783,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "PUMP": {
@@ -1837,11 +1862,17 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "LDO": {
    "items": [
+    {
+     "title": "Lido Vault Takes Most of Kelp\u2019s Instant stETH Liquidity in 12 Seconds",
+     "source": "The Defiant",
+     "date": "2026-12-07",
+     "url": "https://thedefiant.io/news/defi/lido-vault-takes-most-of-kelp-s-instant-steth-liquidity-in-12-seconds"
+    },
     {
      "title": "Quantum Breaking Crypto? / Lido Launches Lending w. Muriel M\u00e9dard & Izzy Passadis",
      "source": "The Defiant",
@@ -1888,15 +1919,15 @@
     ],
     "cited_items": [
      {
-      "title": "Lido expands into lending with checks for stolen crypto collateral",
-      "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
-      "source": "The Block",
+      "title": "Lido Launches Lending With Checks for Stolen Collateral",
+      "url": "https://thedefiant.io/news/defi/lido-launches-lending-with-checks-for-stolen-collateral",
+      "source": "The Defiant",
       "date": "2026-12-03"
      },
      {
-      "title": "Lido Launches Lending Market That Screens Collateral for Stolen Funds",
-      "url": "https://thedefiant.io/news/defi/lido-launches-lending-market-that-screens-collateral-for-stolen-funds",
-      "source": "The Defiant",
+      "title": "Lido expands into lending with checks for stolen crypto collateral",
+      "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+      "source": "The Block",
       "date": "2026-12-03"
      }
     ],
@@ -1904,11 +1935,17 @@
      "FA3",
      "FC6"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "ENA": {
    "items": [
+    {
+     "title": "Ethena Pay Brings Its USDe Payments App to 31 US States",
+     "source": "The Defiant",
+     "date": "2026-12-07",
+     "url": "https://thedefiant.io/news/defi/ethena-pay-brings-its-usde-payments-app-to-31-us-states"
+    },
     {
      "title": "Ethena Says sUSDe Wait Is Gone; Early Checks Read One Day",
      "source": "The Defiant",
@@ -1920,9 +1957,16 @@
     "stance": "neutral",
     "text": "Real pivot: equity perpetuals expansion [1,2] and Ethena Pay's 48-country USDe rollout [6] are genuine attempts to rebuild revenue after USDe's 72% supply drop, though shutting HIP-3 [1] shows product struggles. The buyback vote [4] is procedural; supply must still double first. [3,5] add little.",
     "cited": [
-     1
+     1,
+     2
     ],
     "cited_items": [
+     {
+      "title": "Ethena Pay Brings Its USDe Payments App to 31 US States",
+      "url": "https://thedefiant.io/news/defi/ethena-pay-brings-its-usde-payments-app-to-31-us-states",
+      "source": "The Defiant",
+      "date": "2026-12-07"
+     },
      {
       "title": "Ethena Says sUSDe Wait Is Gone; Early Checks Read One Day",
       "url": "https://thedefiant.io/news/defi/ethena-says-susde-wait-is-gone-early-checks-read-one-day",
@@ -1931,7 +1975,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "ONDO": {
@@ -1958,7 +2002,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "LEO": {
@@ -1985,7 +2029,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "OKB": {
@@ -2061,7 +2105,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "ARB": {
@@ -2101,7 +2145,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "XLM": {
@@ -2137,7 +2181,7 @@
      "FA3",
      "FC3"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "BCH": {
@@ -2148,7 +2192,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "ETC": {
@@ -2159,7 +2203,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   },
   "XTZ": {
@@ -2172,7 +2216,7 @@
     "filters": [
      "FC6"
     ],
-    "as_of": "2026-12-06"
+    "as_of": "2026-12-07"
    }
   }
  }
