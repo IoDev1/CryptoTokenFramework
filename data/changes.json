@@ -1,37 +1,37 @@
 {
- "to": "2026-12-10",
- "from": "2026-12-04",
+ "to": "2026-12-11",
+ "from": "2026-12-05",
  "days": 6,
  "movers": [
   {
-   "tk": "COMP",
-   "pct": -37.8,
-   "price": 10.84
+   "tk": "XMR",
+   "pct": 37.7,
+   "price": 336.17
   },
   {
-   "tk": "FET",
-   "pct": -24.4,
-   "price": 0.088878
+   "tk": "OKB",
+   "pct": 24.8,
+   "price": 84.7
   },
   {
-   "tk": "KAITO",
-   "pct": -21.1,
-   "price": 0.114286
+   "tk": "BCH",
+   "pct": 24.8,
+   "price": 189.36
   },
   {
-   "tk": "INJ",
-   "pct": -20.2,
-   "price": 5.01
+   "tk": "LTC",
+   "pct": 21.3,
+   "price": 38.76
   },
   {
-   "tk": "NEAR",
-   "pct": -20.2,
-   "price": 2.64
+   "tk": "AAVE",
+   "pct": 19.8,
+   "price": 88.27
   },
   {
-   "tk": "MORPHO",
-   "pct": -20.0,
-   "price": 1.28
+   "tk": "KAS",
+   "pct": 17.9,
+   "price": 0.02410515
   }
  ],
  "verdicts": [],
