@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-13",
  "source": "Outlet RSS (CoinDesk, Cointelegraph, Decrypt, The Block, DL News, The Defiant, CryptoSlate, BeInCrypto), last 14 days",
  "tokens": {
   "HBAR": {
@@ -10,7 +10,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "STX": {
@@ -40,7 +40,7 @@
      "FC6",
      "FC3"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "RENDER": {
@@ -51,7 +51,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "AAVE": {
@@ -155,7 +155,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "QNT": {
@@ -166,11 +166,23 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "SOL": {
    "items": [
+    {
+     "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
+     "source": "CryptoSlate",
+     "date": "2026-12-13",
+     "url": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/"
+    },
+    {
+     "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+     "source": "Cointelegraph",
+     "date": "2026-12-13",
+     "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
     {
      "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
      "source": "The Block",
@@ -206,18 +218,6 @@
      "source": "Decrypt",
      "date": "2026-12-09",
      "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad"
-    },
-    {
-     "title": "ZetaChain Targets Midnight ET for Solana Migration",
-     "source": "The Defiant",
-     "date": "2026-12-09",
-     "url": "https://thedefiant.io/news/blockchains/zetachain-targets-midnight-et-for-solana-migration"
-    },
-    {
-     "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
-     "source": "The Block",
-     "date": "2026-12-08",
-     "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576"
     }
    ],
    "opinion": {
@@ -230,9 +230,15 @@
     ],
     "cited_items": [
      {
-      "title": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-      "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-      "source": "The Block",
+      "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
+      "url": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/",
+      "source": "CryptoSlate",
+      "date": "2026-12-13"
+     },
+     {
+      "title": "Phoenix Overtakes Jupiter in Solana Perps Open Interest",
+      "url": "https://thedefiant.io/news/defi/phoenix-overtakes-jupiter-in-solana-perps-open-interest",
+      "source": "The Defiant",
       "date": "2026-12-12"
      },
      {
@@ -240,16 +246,10 @@
       "url": "https://thedefiant.io/news/blockchains/solana-mainnet-to-require-sbpfv3-for-program-deploys",
       "source": "The Defiant",
       "date": "2026-12-10"
-     },
-     {
-      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-      "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
-      "source": "Decrypt",
-      "date": "2026-12-09"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "TAO": {
@@ -289,11 +289,17 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "ETH": {
    "items": [
+    {
+     "title": "Ethereum\u2019s quantum proposal could leave smaller validators without a vote on transaction finality",
+     "source": "CryptoSlate",
+     "date": "2026-12-12",
+     "url": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/"
+    },
     {
      "title": "Ethereum\u2019s Share of Tracked Dollar Stablecoins Falls Below Half",
      "source": "The Defiant",
@@ -335,12 +341,6 @@
      "source": "CryptoSlate",
      "date": "2026-12-10",
      "url": "https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/"
-    },
-    {
-     "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
-     "source": "The Block",
-     "date": "2026-12-10",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"
     }
    ],
    "opinion": {
@@ -351,8 +351,8 @@
     ],
     "cited_items": [
      {
-      "title": "Lighter Drops BN254 From Its Ethereum Proof System",
-      "url": "https://thedefiant.io/news/security/lighter-drops-bn254-from-its-ethereum-proof-system",
+      "title": "Ethereum\u2019s Share of Tracked Dollar Stablecoins Falls Below Half",
+      "url": "https://thedefiant.io/news/markets/ethereum-s-share-of-tracked-dollar-stablecoins-falls-below-half",
       "source": "The Defiant",
       "date": "2026-12-11"
      }
@@ -360,7 +360,7 @@
     "filters": [
      "FB1"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "SKY": {
@@ -371,7 +371,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "XMR": {
@@ -424,7 +424,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "INJ": {
@@ -437,7 +437,7 @@
     "filters": [
      "FC4"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "NEAR": {
@@ -448,7 +448,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "UNI": {
@@ -488,7 +488,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "HYPE": {
@@ -566,7 +566,7 @@
     "filters": [
      "FA1"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "LINK": {
@@ -605,7 +605,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "FET": {
@@ -616,7 +616,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "BNB": {
@@ -650,18 +650,6 @@
      "source": "BeInCrypto",
      "date": "2026-11-29",
      "url": "https://beincrypto.com/pots-money-ibs-mint-exploit/"
-    },
-    {
-     "title": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot",
-     "source": "The Defiant",
-     "date": "2026-11-28",
-     "url": "https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot"
-    },
-    {
-     "title": "BNB Chain\u2019s new blockchain could make the same PancakeSwap trade 27% more expensive",
-     "source": "CryptoSlate",
-     "date": "2026-11-28",
-     "url": "https://cryptoslate.com/bnb-chains-new-blockchain-could-make-the-same-pancakeswap-trade-27-more-expensive/"
     }
    ],
    "opinion": {
@@ -670,8 +658,7 @@
     "cited": [
      3,
      4,
-     5,
-     6
+     5
     ],
     "cited_items": [
      {
@@ -691,16 +678,10 @@
       "url": "https://beincrypto.com/pots-money-ibs-mint-exploit/",
       "source": "BeInCrypto",
       "date": "2026-11-29"
-     },
-     {
-      "title": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot",
-      "source": "The Defiant",
-      "date": "2026-11-28"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "Canton": {
@@ -727,7 +708,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "AVAX": {
@@ -767,7 +748,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "KAS": {
@@ -813,7 +794,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "VET": {
@@ -824,7 +805,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "TRX": {
@@ -835,7 +816,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "CVX": {
@@ -846,7 +827,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "LTC": {
@@ -864,7 +845,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "SUI": {
@@ -930,7 +911,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "SNX": {
@@ -943,7 +924,7 @@
     "filters": [
      "FC4"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "ADA": {
@@ -1009,7 +990,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "DOT": {
@@ -1020,7 +1001,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "POL": {
@@ -1101,7 +1082,7 @@
      "FC1",
      "FC4"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "CRV": {
@@ -1170,7 +1151,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "Sonic": {
@@ -1181,7 +1162,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "ICP": {
@@ -1192,7 +1173,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "YFI": {
@@ -1203,7 +1184,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "COMP": {
@@ -1214,7 +1195,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "DASH": {
@@ -1225,7 +1206,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "JUP": {
@@ -1271,11 +1252,17 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "XRP": {
    "items": [
+    {
+     "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
+     "source": "CryptoSlate",
+     "date": "2026-12-13",
+     "url": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/"
+    },
     {
      "title": "Bitrue Has Something Special for XRP Holders: Check Your Early Access",
      "source": "BeInCrypto",
@@ -1317,12 +1304,6 @@
      "source": "Decrypt",
      "date": "2026-12-05",
      "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp"
-    },
-    {
-     "title": "XRP Could Face Another Major Crash Because of Institutional Debt",
-     "source": "BeInCrypto",
-     "date": "2026-12-05",
-     "url": "https://beincrypto.com/xrp-price-crash-risk-institutional-debt/"
     }
    ],
    "opinion": {
@@ -1336,6 +1317,12 @@
      6
     ],
     "cited_items": [
+     {
+      "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
+      "url": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
+      "source": "CryptoSlate",
+      "date": "2026-12-13"
+     },
      {
       "title": "Bitrue Has Something Special for XRP Holders: Check Your Early Access",
       "url": "https://beincrypto.com/bitrue-something-special-xrp-holders/",
@@ -1355,20 +1342,14 @@
       "date": "2026-12-10"
      },
      {
-      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-      "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-      "source": "Decrypt",
+      "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+      "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+      "source": "The Block",
       "date": "2026-12-09"
-     },
-     {
-      "title": "An electricity token logged $2.3 billion across 91 transfers. Where did XRP come in?",
-      "url": "https://cryptoslate.com/an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in/",
-      "source": "CryptoSlate",
-      "date": "2026-12-08"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "MORPHO": {
@@ -1417,7 +1398,7 @@
      "FA3",
      "FC3"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "SEI": {
@@ -1428,7 +1409,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "ZEC": {
@@ -1532,7 +1513,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "TON": {
@@ -1545,7 +1526,7 @@
     "filters": [
      "FC3"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "EGLD": {
@@ -1556,7 +1537,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "WLD": {
@@ -1567,7 +1548,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "PLUME": {
@@ -1594,7 +1575,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "KAITO": {
@@ -1605,7 +1586,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "VIRTUAL": {
@@ -1616,11 +1597,47 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "BTC": {
    "items": [
+    {
+     "title": "Saylor hints at another bitcoin buy as Strategy\u2019s STRC buybacks top $2 billion this quarter",
+     "source": "The Block",
+     "date": "2026-12-13",
+     "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+    },
+    {
+     "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout",
+     "source": "CryptoSlate",
+     "date": "2026-12-13",
+     "url": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/"
+    },
+    {
+     "title": "Why moving 340,526 Bitcoin may have said little about selling",
+     "source": "CryptoSlate",
+     "date": "2026-12-13",
+     "url": "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/"
+    },
+    {
+     "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
+     "source": "CryptoSlate",
+     "date": "2026-12-13",
+     "url": "https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/"
+    },
+    {
+     "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
+     "source": "BeInCrypto",
+     "date": "2026-12-13",
+     "url": "https://beincrypto.com/blackrock-bitcoin-etf-ibit-death-cross/"
+    },
+    {
+     "title": "Testing a used Bitcoin mining rig can now cost more than the machine\u2019s wholesale price",
+     "source": "CryptoSlate",
+     "date": "2026-12-13",
+     "url": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/"
+    },
     {
      "title": "Bitcoin cryptographer says moving to new signature cryptography \u2018has to be Bitcoin\u2019s top priority\u2019",
      "source": "The Block",
@@ -1632,42 +1649,6 @@
      "source": "CryptoSlate",
      "date": "2026-12-12",
      "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/"
-    },
-    {
-     "title": "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low",
-     "source": "The Defiant",
-     "date": "2026-12-12",
-     "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low"
-    },
-    {
-     "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
-     "source": "BeInCrypto",
-     "date": "2026-12-12",
-     "url": "https://beincrypto.com/bitcoin-miners-record-low-hashprice/"
-    },
-    {
-     "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-     "source": "The Block",
-     "date": "2026-12-12",
-     "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
-    },
-    {
-     "title": "WBTC Starts Moving Bitcoin Reserves to Cut Quantum Risk",
-     "source": "The Defiant",
-     "date": "2026-12-12",
-     "url": "https://thedefiant.io/news/security/wbtc-starts-moving-bitcoin-reserves-to-cut-quantum-risk"
-    },
-    {
-     "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
-     "source": "CryptoSlate",
-     "date": "2026-12-11",
-     "url": "https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/"
-    },
-    {
-     "title": "Hashcover Would Keep Bitcoin\u2019s Current Signature Curve",
-     "source": "The Defiant",
-     "date": "2026-12-11",
-     "url": "https://thedefiant.io/news/security/hashcover-would-keep-bitcoin-s-current-signature-curve"
     }
    ],
    "opinion": {
@@ -1679,20 +1660,20 @@
     ],
     "cited_items": [
      {
-      "title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
-      "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
+      "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout",
+      "url": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/",
       "source": "CryptoSlate",
-      "date": "2026-12-12"
+      "date": "2026-12-13"
      },
      {
-      "title": "Bitcoin Mining Difficulty Falls 7.18% After Hashprice Low",
-      "url": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
-      "source": "The Defiant",
-      "date": "2026-12-12"
+      "title": "Why moving 340,526 Bitcoin may have said little about selling",
+      "url": "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/",
+      "source": "CryptoSlate",
+      "date": "2026-12-13"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "VVV": {
@@ -1719,7 +1700,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "PENDLE": {
@@ -1746,7 +1727,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "AERO": {
@@ -1760,7 +1741,7 @@
      "FC3",
      "FB2"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "RAY": {
@@ -1771,7 +1752,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "PUMP": {
@@ -1798,7 +1779,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "LDO": {
@@ -1865,7 +1846,7 @@
      "FA3",
      "FC6"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "ENA": {
@@ -1930,7 +1911,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "ONDO": {
@@ -2009,7 +1990,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "LEO": {
@@ -2036,7 +2017,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "OKB": {
@@ -2070,12 +2051,6 @@
      "source": "The Defiant",
      "date": "2026-12-02",
      "url": "https://thedefiant.io/news/tokens/usd1-rebounded-from-0-94-usdt-on-binance-and-okx"
-    },
-    {
-     "title": "OKX CEO Dismisses $2 Billion Hack Rumors After Friday Night Crypto Panic",
-     "source": "BeInCrypto",
-     "date": "2026-11-28",
-     "url": "https://beincrypto.com/okx-ceo-denies-2-billion-hack-rumor/"
     }
    ],
    "opinion": {
@@ -2100,7 +2075,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "ARB": {
@@ -2153,7 +2128,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "XLM": {
@@ -2183,7 +2158,7 @@
      "FA3",
      "FC3"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "BCH": {
@@ -2194,7 +2169,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "ETC": {
@@ -2205,7 +2180,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   },
   "XTZ": {
@@ -2234,7 +2209,7 @@
     "filters": [
      "FC6"
     ],
-    "as_of": "2026-12-12"
+    "as_of": "2026-12-13"
    }
   }
  }
