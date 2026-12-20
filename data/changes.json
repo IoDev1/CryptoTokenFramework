@@ -1,37 +1,37 @@
 {
- "to": "2026-12-19",
+ "to": "2026-12-20",
  "from": "2026-12-13",
- "days": 6,
+ "days": 7,
  "movers": [
   {
    "tk": "EGLD",
-   "pct": 31.1,
-   "price": 2.49
+   "pct": 47.4,
+   "price": 2.8
   },
   {
    "tk": "MORPHO",
-   "pct": 28.0,
-   "price": 1.69
+   "pct": 33.3,
+   "price": 1.76
   },
   {
-   "tk": "WLD",
-   "pct": 24.4,
-   "price": 0.256391
+   "tk": "VVV",
+   "pct": 26.6,
+   "price": 29.79
   },
   {
    "tk": "ENA",
-   "pct": 21.8,
-   "price": 0.122701
+   "pct": 24.2,
+   "price": 0.12515
   },
   {
-   "tk": "TAO",
-   "pct": 21.4,
-   "price": 180.83
+   "tk": "AERO",
+   "pct": 23.2,
+   "price": 0.425044
   },
   {
-   "tk": "VIRTUAL",
-   "pct": 20.9,
-   "price": 0.316143
+   "tk": "WLD",
+   "pct": 22.5,
+   "price": 0.252401
   }
  ],
  "verdicts": [],
