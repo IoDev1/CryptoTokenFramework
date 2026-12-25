@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "source": "Outlet RSS (CoinDesk, Cointelegraph, Decrypt, The Block, DL News, The Defiant, CryptoSlate, BeInCrypto), last 14 days",
  "tokens": {
   "HBAR": {
@@ -10,7 +10,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "STX": {
@@ -40,7 +40,7 @@
      "FC6",
      "FC3"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "RENDER": {
@@ -51,7 +51,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "AAVE": {
@@ -155,7 +155,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "QNT": {
@@ -166,11 +166,23 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "SOL": {
    "items": [
+    {
+     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+     "source": "The Block",
+     "date": "2026-12-24",
+     "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
+    },
+    {
+     "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+     "source": "Decrypt",
+     "date": "2026-12-24",
+     "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market"
+    },
     {
      "title": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default",
      "source": "The Defiant",
@@ -206,18 +218,6 @@
      "source": "Cointelegraph",
      "date": "2026-12-21",
      "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "title": "Solana Opens Public Testnet for Post-Quantum Signing",
-     "source": "The Defiant",
-     "date": "2026-12-20",
-     "url": "https://thedefiant.io/news/blockchains/solana-opens-public-testnet-for-post-quantum-signing"
-    },
-    {
-     "title": "Zelle\u2019s Solana Demo Previewed Cross-Border Payments",
-     "source": "The Defiant",
-     "date": "2026-12-20",
-     "url": "https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments"
     }
    ],
    "opinion": {
@@ -230,9 +230,15 @@
     ],
     "cited_items": [
      {
-      "title": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default",
-      "url": "https://thedefiant.io/news/tokens/sol-strategies-posts-c-102-1m-loss-discloses-waived-default",
-      "source": "The Defiant",
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "source": "The Block",
+      "date": "2026-12-24"
+     },
+     {
+      "title": "SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price",
+      "url": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
+      "source": "CryptoSlate",
       "date": "2026-12-23"
      },
      {
@@ -240,16 +246,10 @@
       "url": "https://thedefiant.io/news/hacks/gala-games-warns-against-trading-gala-on-solana",
       "source": "The Defiant",
       "date": "2026-12-21"
-     },
-     {
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "2026-12-21"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "TAO": {
@@ -302,7 +302,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "ETH": {
@@ -312,6 +312,18 @@
      "source": "CryptoSlate",
      "date": "2026-12-24",
      "url": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/"
+    },
+    {
+     "title": "Grayscale\u2019s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
+     "source": "CryptoSlate",
+     "date": "2026-12-24",
+     "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/"
+    },
+    {
+     "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
+     "source": "CryptoSlate",
+     "date": "2026-12-24",
+     "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/"
     },
     {
      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
@@ -342,18 +354,6 @@
      "source": "Decrypt",
      "date": "2026-12-23",
      "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats"
-    },
-    {
-     "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core",
-     "source": "The Defiant",
-     "date": "2026-12-23",
-     "url": "https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core"
-    },
-    {
-     "title": "Ethereum Foundation tests whether AI can handle the network\u2019s future upgrades",
-     "source": "The Block",
-     "date": "2026-12-23",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647"
     }
    ],
    "opinion": {
@@ -364,16 +364,16 @@
     ],
     "cited_items": [
      {
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "2026-12-23"
+      "title": "Grayscale\u2019s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
+      "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
+      "source": "CryptoSlate",
+      "date": "2026-12-24"
      }
     ],
     "filters": [
      "FB1"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "SKY": {
@@ -384,34 +384,18 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "XMR": {
-   "items": [
-    {
-     "title": "Nestl\u00e9 confirms data breach as hackers demand $80 million in bitcoin, monero",
-     "source": "The Block",
-     "date": "2026-12-10",
-     "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288"
-    }
-   ],
+   "items": [],
    "opinion": {
     "stance": "neutral",
     "text": "Real rally: privacy-coin sector +213% [1] and a THORChain-integration-driven 12.6% surge [4], with a Midnight comparison piece [2] adding context. [3,5,6] are buy-guide/price-prediction spam. Delisting and hashrate-concentration risk untouched.",
-    "cited": [
-     1
-    ],
-    "cited_items": [
-     {
-      "title": "Nestl\u00e9 confirms data breach as hackers demand $80 million in bitcoin, monero",
-      "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-      "source": "The Block",
-      "date": "2026-12-10"
-     }
-    ],
+    "cited": [],
+    "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "INJ": {
@@ -431,7 +415,7 @@
     "filters": [
      "FC4"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "NEAR": {
@@ -442,7 +426,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "UNI": {
@@ -495,7 +479,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "HYPE": {
@@ -573,7 +557,7 @@
     "filters": [
      "FA1"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "LINK": {
@@ -649,7 +633,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "FET": {
@@ -660,7 +644,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "BNB": {
@@ -725,7 +709,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "Canton": {
@@ -791,7 +775,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "AVAX": {
@@ -807,12 +791,6 @@
      "source": "The Block",
      "date": "2026-12-17",
      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835"
-    },
-    {
-     "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
-     "source": "The Block",
-     "date": "2026-12-10",
-     "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180"
     }
    ],
    "opinion": {
@@ -820,8 +798,7 @@
     "text": "Charles Schwab adding AVAX access [3], echoed in a price-target piece [4], is genuine distribution news; rest is prediction spam [1,6] and routine price pages [2,5]. Doesn't address the Foundation-as-structural-seller or collapsed-fee risk.",
     "cited": [
      1,
-     2,
-     3
+     2
     ],
     "cited_items": [
      {
@@ -835,16 +812,10 @@
       "url": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
       "source": "The Block",
       "date": "2026-12-17"
-     },
-     {
-      "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
-      "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
-      "source": "The Block",
-      "date": "2026-12-10"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "KAS": {
@@ -890,7 +861,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "VET": {
@@ -901,7 +872,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "TRX": {
@@ -928,7 +899,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "CVX": {
@@ -939,7 +910,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "LTC": {
@@ -950,7 +921,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "SUI": {
@@ -977,7 +948,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "SNX": {
@@ -990,7 +961,7 @@
     "filters": [
      "FC4"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "ADA": {
@@ -1030,18 +1001,6 @@
      "source": "The Defiant",
      "date": "2026-12-15",
      "url": "https://thedefiant.io/news/blockchains/input-output-targets-first-half-of-2027-for-cardano-mini-pq"
-    },
-    {
-     "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027",
-     "source": "The Defiant",
-     "date": "2026-12-10",
-     "url": "https://thedefiant.io/news/blockchains/cardano-weighs-520-million-ada-treasury-cap-for-2027"
-    },
-    {
-     "title": "Cardano\u2019s Intersect Discloses Member Portal Breach",
-     "source": "The Defiant",
-     "date": "2026-12-10",
-     "url": "https://thedefiant.io/news/security/cardano-s-intersect-discloses-member-portal-breach"
     }
    ],
    "opinion": {
@@ -1094,7 +1053,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "DOT": {
@@ -1105,7 +1064,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "POL": {
@@ -1126,7 +1085,7 @@
      "FC1",
      "FC4"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "CRV": {
@@ -1166,12 +1125,6 @@
      "source": "The Defiant",
      "date": "2026-12-11",
      "url": "https://thedefiant.io/news/security/hashcover-would-keep-bitcoin-s-current-signature-curve"
-    },
-    {
-     "title": "Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019",
-     "source": "Cointelegraph",
-     "date": "2026-12-10",
-     "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
    "opinion": {
@@ -1189,7 +1142,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "Sonic": {
@@ -1200,7 +1153,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "ICP": {
@@ -1211,7 +1164,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "YFI": {
@@ -1222,7 +1175,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "COMP": {
@@ -1233,7 +1186,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "DASH": {
@@ -1244,7 +1197,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "JUP": {
@@ -1290,7 +1243,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "XRP": {
@@ -1314,6 +1267,18 @@
      "url": "https://beincrypto.com/xrp-price-worst-q4-etf-outflows/"
     },
     {
+     "title": "XRP ETF split could cash out investors with fewer than 10 shares",
+     "source": "CryptoSlate",
+     "date": "2026-12-24",
+     "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/"
+    },
+    {
+     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+     "source": "The Block",
+     "date": "2026-12-24",
+     "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
+    },
+    {
      "title": "XRP Wallets Hit a Record High. So Why Is the Price Down 60%?",
      "source": "BeInCrypto",
      "date": "2026-12-22",
@@ -1330,18 +1295,6 @@
      "source": "The Defiant",
      "date": "2026-12-20",
      "url": "https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold"
-    },
-    {
-     "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
-     "source": "CryptoSlate",
-     "date": "2026-12-20",
-     "url": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/"
-    },
-    {
-     "title": "Why Evernorth needed 20 million more XRP just to stand still",
-     "source": "CryptoSlate",
-     "date": "2026-12-19",
-     "url": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/"
     }
    ],
    "opinion": {
@@ -1374,20 +1327,20 @@
       "date": "2026-12-24"
      },
      {
+      "title": "XRP ETF split could cash out investors with fewer than 10 shares",
+      "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+      "source": "CryptoSlate",
+      "date": "2026-12-24"
+     },
+     {
       "title": "XRP Wallets Hit a Record High. So Why Is the Price Down 60%?",
       "url": "https://beincrypto.com/xrp-wallets-record-high-price-decline/",
       "source": "BeInCrypto",
       "date": "2026-12-22"
-     },
-     {
-      "title": "XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold",
-      "url": "https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold",
-      "source": "The Defiant",
-      "date": "2026-12-20"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "MORPHO": {
@@ -1423,7 +1376,7 @@
      "FA3",
      "FC3"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "SEI": {
@@ -1434,11 +1387,17 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "ZEC": {
    "items": [
+    {
+     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+     "source": "The Block",
+     "date": "2026-12-24",
+     "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
+    },
     {
      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
      "source": "Decrypt",
@@ -1480,12 +1439,6 @@
      "source": "The Block",
      "date": "2026-12-22",
      "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
-    },
-    {
-     "title": "Zcash\u2019s Sapling Pool Shrinks 41%, Mostly Before NU8",
-     "source": "The Defiant",
-     "date": "2026-12-21",
-     "url": "https://thedefiant.io/news/blockchains/zcash-s-sapling-pool-shrinks-41-mostly-before-nu8"
     }
    ],
    "opinion": {
@@ -1500,6 +1453,12 @@
      6
     ],
     "cited_items": [
+     {
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "source": "The Block",
+      "date": "2026-12-24"
+     },
      {
       "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
       "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
@@ -1529,16 +1488,10 @@
       "url": "https://thedefiant.io/news/blockchains/zcash-opens-polls-on-proposed-sapling-freeze-for-jan-12",
       "source": "The Defiant",
       "date": "2026-12-23"
-     },
-     {
-      "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5%",
-      "url": "https://thedefiant.io/news/markets/zcash-jumps-29-in-two-hours-as-bitcoin-gains-5",
-      "source": "The Defiant",
-      "date": "2026-12-22"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "TON": {
@@ -1551,7 +1504,7 @@
     "filters": [
      "FC3"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "EGLD": {
@@ -1562,7 +1515,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "WLD": {
@@ -1573,7 +1526,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "PLUME": {
@@ -1584,7 +1537,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "KAITO": {
@@ -1595,7 +1548,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "VIRTUAL": {
@@ -1606,11 +1559,47 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "BTC": {
    "items": [
+    {
+     "title": "Michael Saylor\u2019s Bitcoin security prediction faces a billion-dollar question long before 2140",
+     "source": "CryptoSlate",
+     "date": "2026-12-25",
+     "url": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/"
+    },
+    {
+     "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+     "source": "Cointelegraph",
+     "date": "2026-12-25",
+     "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+     "source": "Cointelegraph",
+     "date": "2026-12-25",
+     "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "title": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next?",
+     "source": "BeInCrypto",
+     "date": "2026-12-25",
+     "url": "https://beincrypto.com/bitcoin-price-santa-rally-50000/"
+    },
+    {
+     "title": "Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It?",
+     "source": "BeInCrypto",
+     "date": "2026-12-25",
+     "url": "https://beincrypto.com/bitcoin-price-breaking-yearly-pattern/"
+    },
+    {
+     "title": "What Happens to Bitcoin After a Long Dollar Index Streak Ends?",
+     "source": "BeInCrypto",
+     "date": "2026-12-25",
+     "url": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/"
+    },
     {
      "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears",
      "source": "CryptoSlate",
@@ -1622,42 +1611,6 @@
      "source": "Cointelegraph",
      "date": "2026-12-24",
      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "title": "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
-     "source": "BeInCrypto",
-     "date": "2026-12-24",
-     "url": "https://beincrypto.com/coinbase-stablecoin-forecast-cut-bitcoin-demand/"
-    },
-    {
-     "title": "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
-     "source": "CryptoSlate",
-     "date": "2026-12-24",
-     "url": "https://cryptoslate.com/china-wants-to-classify-repairing-and-storing-bitcoin-mining-rigs-as-mining-itself/"
-    },
-    {
-     "title": "Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals",
-     "source": "CryptoSlate",
-     "date": "2026-12-24",
-     "url": "https://cryptoslate.com/bitcoin-drops-nearly-570-in-an-hour-as-us-economic-data-delivers-mixed-signals/"
-    },
-    {
-     "title": "Bitcoin has nearly 93,000 pending transactions but miners are seeing little relief",
-     "source": "CryptoSlate",
-     "date": "2026-12-23",
-     "url": "https://cryptoslate.com/bitcoin-has-nearly-93000-pending-transactions-but-miners-are-seeing-little-relief/"
-    },
-    {
-     "title": "Bitcoin short squeeze faded as spot sellers took the lead",
-     "source": "CryptoSlate",
-     "date": "2026-12-23",
-     "url": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/"
-    },
-    {
-     "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-     "source": "Decrypt",
-     "date": "2026-12-23",
-     "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts"
     }
    ],
    "opinion": {
@@ -1669,20 +1622,20 @@
     ],
     "cited_items": [
      {
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
      },
      {
-      "title": "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
-      "url": "https://beincrypto.com/coinbase-stablecoin-forecast-cut-bitcoin-demand/",
-      "source": "BeInCrypto",
-      "date": "2026-12-24"
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "2026-12-25"
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "VVV": {
@@ -1693,7 +1646,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "PENDLE": {
@@ -1720,7 +1673,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "AERO": {
@@ -1734,7 +1687,7 @@
      "FC3",
      "FB2"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "RAY": {
@@ -1745,7 +1698,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "PUMP": {
@@ -1772,7 +1725,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "LDO": {
@@ -1793,7 +1746,7 @@
      "FA3",
      "FC6"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "ENA": {
@@ -1833,7 +1786,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "ONDO": {
@@ -1937,7 +1890,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "LEO": {
@@ -1948,7 +1901,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "OKB": {
@@ -2012,7 +1965,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "ARB": {
@@ -2052,7 +2005,7 @@
      }
     ],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "XLM": {
@@ -2082,7 +2035,7 @@
      "FA3",
      "FC3"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "BCH": {
@@ -2093,7 +2046,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "ETC": {
@@ -2104,7 +2057,7 @@
     "cited": [],
     "cited_items": [],
     "filters": [],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   },
   "XTZ": {
@@ -2133,7 +2086,7 @@
     "filters": [
      "FC6"
     ],
-    "as_of": "2026-12-24"
+    "as_of": "2026-12-25"
    }
   }
  }
