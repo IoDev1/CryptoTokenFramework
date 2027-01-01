@@ -1,41 +1,101 @@
 {
- "to": "2026-12-31",
- "from": "2026-12-25",
+ "to": "2027-01-01",
+ "from": "2026-12-26",
  "days": 6,
  "movers": [
   {
    "tk": "ZEC",
-   "pct": 32.8,
-   "price": 1061.97
-  },
-  {
-   "tk": "Canton",
-   "pct": 21.1,
-   "price": 0.100764
+   "pct": 27.2,
+   "price": 1024.34
   },
   {
    "tk": "PUMP",
-   "pct": 20.7,
-   "price": 0.00370772
-  },
-  {
-   "tk": "DASH",
-   "pct": 18.5,
-   "price": 36.05
+   "pct": 24.8,
+   "price": 0.00382913
   },
   {
    "tk": "NEAR",
-   "pct": 18.3,
-   "price": 2.65
+   "pct": 23.1,
+   "price": 2.72
   },
   {
-   "tk": "VET",
-   "pct": -14.2,
-   "price": 0.00395424
+   "tk": "DASH",
+   "pct": 13.8,
+   "price": 33.87
+  },
+  {
+   "tk": "OKB",
+   "pct": 12.4,
+   "price": 91.77
+  },
+  {
+   "tk": "Canton",
+   "pct": 12.3,
+   "price": 0.101826
   }
  ],
- "verdicts": [],
- "tiers": [],
+ "verdicts": [
+  {
+   "tk": "LDO",
+   "from": 10.0,
+   "to": 9.5,
+   "flips": [
+    {
+     "id": "FC5",
+     "from": 1,
+     "to": 0
+    }
+   ]
+  },
+  {
+   "tk": "CVX",
+   "from": 10.0,
+   "to": 9.5,
+   "flips": [
+    {
+     "id": "FC5",
+     "from": 1,
+     "to": 0
+    }
+   ]
+  },
+  {
+   "tk": "POL",
+   "from": 9.5,
+   "to": 9.0,
+   "flips": [
+    {
+     "id": "FC5",
+     "from": 1,
+     "to": 0
+    }
+   ]
+  },
+  {
+   "tk": "XRP",
+   "from": 5.0,
+   "to": 5.5,
+   "flips": [
+    {
+     "id": "FC2",
+     "from": 0,
+     "to": 1
+    }
+   ]
+  }
+ ],
+ "tiers": [
+  {
+   "tk": "LDO",
+   "from": "core",
+   "to": "watch"
+  },
+  {
+   "tk": "CVX",
+   "from": "core",
+   "to": "watch"
+  }
+ ],
  "stances": [],
  "disagreement": null,
  "new_tokens": []

@@ -1,2 +1,2 @@
-ETC: price $5.7, mcap 907824633, FDV 907824633, circ 100.0% of existing supply (unminted 24.4%, max supply capped), from ATH -96.6% (ATH 2021-05-06), fees30d None, rev30d None, rev prior30d None, rev1y None, llama source: None
-XTZ: price $0.226182, mcap 249440726, FDV 253951017, circ 98.2% of existing supply (unminted 0.0%, max supply UNCAPPED), from ATH -97.5% (ATH 2021-10-03), fees30d 5370, rev30d 2230, rev prior30d 3408, rev1y 149244, llama source: Tezos
+ETC: price $4.77, mcap 760130395, FDV 760130395, circ 100.0% of existing supply (unminted 24.3%, max supply capped), from ATH -97.1% (ATH 2021-05-06), fees30d None, rev30d None, rev prior30d None, rev1y None, llama source: None
+XTZ: price $0.196329, mcap 217029839, FDV 220944965, circ 98.2% of existing supply (unminted 0.0%, max supply UNCAPPED), from ATH -97.8% (ATH 2021-10-03), fees30d 2878, rev30d 1363, rev prior30d 2261, rev1y 111994, llama source: Tezos

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01",
+ "as_of": "2027-01-01",
  "rater": "Claude Fable 5.1 with web search",
  "rubric": "research/RUBRIC.md",
  "tokens": {
@@ -274,7 +274,7 @@
     1,
     1,
     0,
-    1,
+    0,
     0
    ],
    "evidence": {
@@ -289,7 +289,7 @@
     "FC2": "-94.7% from ATH (supplied) -> pass",
     "FC3": "ETH staked 8.68M (Sep 2025) -> 9.69M (Sep 2026, +12%, DeFiLlama); USD TVL $37.3B->$24.4B and staking share down, but usage in ETH is up",
     "FC4": "Samuels v. Lido DAO (unregistered securities; DAO = general partnership ruling) unresolved; SJ briefing runs into late 2026 -> pending event",
-    "FC5": "Rev30d $2.73M vs prior $2.17M (+26%); 1y rev $36.6M (~$3.05M/mo avg) so not clearly down; material (>$1M)",
+    "FC5": "Overridden: revenue immaterial (< $1M/30d), trend is noise. Was: Rev30d $2.73M vs prior $2.17M (+26%); 1y rev $36.6M (~$3.05M/mo avg) so not clearly down; material (>$1M)",
     "FC6": "NEST buyback paused; 'two DeFi products before YE2026' and ValMart 'early 2027' are undated roadmap items -> no concrete dated catalyst"
    },
    "key_risk": "Governance-only token whose fee-linked buyback is switched off below $40M revenue, while ETH staking share keeps slipping to custodial/institutional rivals",
@@ -1391,7 +1391,7 @@
     1,
     1,
     1,
-    1,
+    0,
     0
    ],
    "evidence": {
@@ -1406,7 +1406,7 @@
     "FC2": "-96.3% from ATH (mechanical pass)",
     "FC3": "Convex TVL $1.0B (Nov-25) -> $1.28B (Jan-26); monthly revenue ~$1.06M Aug-25 vs ~$1.4M Aug-26; Aave/Pendle strategies",
     "FC4": "Curve-dependence risk public for years; no lawsuit, unlock, or delisting pending in 6 months",
-    "FC5": "rev30d $963k vs prior $724k (+33%); 1y $17.0M with monthly series roughly flat $0.8-1.5M -> not clearly down",
+    "FC5": "Overridden: revenue immaterial (< $1M/30d), trend is noise. Was: rev30d $963k vs prior $724k (+33%); 1y $17.0M with monthly series roughly flat $0.8-1.5M -> not clearly down",
     "FC6": "Only 'proposed' Pendle integration; no dated launch, vote, or listing announced"
    },
    "key_risk": "Pseudonymous team running a derivative of Curve whose relevance is shrinking; revenue is ~$12M/yr and fully hostage to Curve volume",
@@ -1648,7 +1648,7 @@
     1,
     1,
     1,
-    1,
+    0,
     0
    ],
    "evidence": {
@@ -1663,7 +1663,7 @@
     "FC2": "-92.3% from ATH (2024-03-13)",
     "FC3": "Record tx counts, stablecoin supply >$3B, Visa settlement $7B run-rate (Apr-2026), Revolut EURR (Aug-2026); fees flat YoY",
     "FC4": "Layoffs/payments pivot public since Jan-2026; no unlock, lawsuit or delisting pending; tokenomics vote not scheduled",
-    "FC5": "rev30d $2.186M vs prior $2.277M (-4%, flat); annualized $26.2M vs rev1y $27.5M (95%) flat",
+    "FC5": "Overridden: revenue immaterial (< $1M/30d), trend is noise. Was: rev30d $2.186M vs prior $2.277M (-4%, flat); annualized $26.2M vs rev1y $27.5M (95%) flat",
     "FC6": "No dated upgrade/vote for Sep-2026 to Mar-2027 on Polygon blog; Gigagas milestones undated"
    },
    "key_risk": "Polygon Labs' payments revenue accrues to the company, not POL, while Base/Arbitrum take L2 share and a 13-member council controls upgrades",
@@ -1986,7 +1986,7 @@
     0,
     0,
     0,
-    0,
+    1,
     1,
     1,
     0,
@@ -2293,7 +2293,7 @@
    ],
    "evidence": {
     "FA1": "No disclosure or on-chain data verifying team/foundation non-selling post Jan-2026 cliff; unverifiable = 0",
-    "FA2": "Corrected: 70.3% of existing supply circulating (stale max-supply cap ignored); future emission is judged under FB3. Was: Circulating 63.9% of 10B capped supply, below 70%",
+    "FA2": "Corrected: 72.4% of existing supply circulating (stale max-supply cap ignored); future emission is judged under FB3. Was: Circulating 63.9% of 10B capped supply, below 70%",
     "FA3": "DeFi TVL $6.5M (Aug-2026) vs $237M (Nov-2025); RWA value ~$177M, far behind Ethereum/Canton/Ondo in RWA",
     "FA4": "CEO Chris Yin + Teddy Pornprinya still shipping (ArbOS 51 Feb-2026, ADGM license, Nest on Solana); CTO Shen died May-2025",
     "FB1": "PLUME is the native gas token of Plume mainnet (Arbitrum Orbit L2)",
