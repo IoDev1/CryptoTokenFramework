@@ -5,33 +5,33 @@
  "movers": [
   {
    "tk": "ZEC",
-   "pct": 27.2,
-   "price": 1024.34
+   "pct": 25.7,
+   "price": 1012.19
   },
   {
    "tk": "PUMP",
-   "pct": 24.8,
-   "price": 0.00382913
+   "pct": 22.8,
+   "price": 0.00376703
   },
   {
    "tk": "NEAR",
-   "pct": 23.1,
-   "price": 2.72
+   "pct": 20.8,
+   "price": 2.67
   },
   {
-   "tk": "DASH",
-   "pct": 13.8,
-   "price": 33.87
+   "tk": "VVV",
+   "pct": 14.2,
+   "price": 37.26
   },
   {
-   "tk": "OKB",
-   "pct": 12.4,
-   "price": 91.77
+   "tk": "TAO",
+   "pct": -12.8,
+   "price": 153.59
   },
   {
-   "tk": "Canton",
-   "pct": 12.3,
-   "price": 0.101826
+   "tk": "KAS",
+   "pct": -12.6,
+   "price": 0.02151339
   }
  ],
  "verdicts": [
